@@ -1,20 +1,9 @@
 {
-  "generatedAt": "2026-11-29T14:21:30.192745+00:00",
+  "generatedAt": "2026-11-30T17:02:43.371122+00:00",
   "events": [
     {
-      "id": "b514d87de7624fca",
-      "date": "2026-11-28",
-      "title": "Robbie & Friends Aktion 100.000",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=11&j=2026&vid=5711",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "ef75c2c262dd6187",
-      "date": "2026-11-29",
+      "id": "a9826527c4b23896",
+      "date": "2026-11-30",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -24,281 +13,6 @@
       "end": "2027-02-07"
     },
     {
-      "id": "3c641b20058c459b",
-      "date": "2026-11-29",
-      "title": "Bhakti Wochenende",
-      "place": "Sri Neem Karoli Baba Mandir",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "87a3bfc39f5e64ff",
-      "date": "2026-11-29",
-      "title": "HANDGEMACHT 2026",
-      "place": "Handwerkskammer Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "33caf94d5a67b0d4",
-      "date": "2026-11-29",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "d7d91df810069a80",
-      "date": "2026-11-29",
-      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
-      "place": "Kunstverein Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "561cdf5f3a3ddee6",
-      "date": "2026-11-29",
-      "title": "Am Wellentresen – Neues Veranstaltungsformat des HfG-Archiv Ulm",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "978e100d7e409f69",
-      "date": "2026-11-29",
-      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1e12483f00e5919d",
-      "date": "2026-11-29",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f9a904f9270613ff",
-      "date": "2026-11-29",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "2cd32b834b2a8775",
-      "date": "2026-11-29",
-      "title": "Neues Veranstaltungsformat: Am Wellentresen",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f896cab6fc611194",
-      "date": "2026-11-29",
-      "title": "Stadtgeschichtliche Dauerausstellung",
-      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "4d2a0bcc447cd088",
-      "date": "2026-11-29",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "83d46388d667f40e",
-      "date": "2026-11-29",
-      "title": "P12 im Advent",
-      "place": "Ulmer Münster",
-      "genre": "Konzerte",
-      "time": "12:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "b6e6e5044da17227",
-      "date": "2026-11-29",
-      "title": "ARTvent",
-      "place": "Galerie Tobias Schrade",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "e017310d777e6da3",
-      "date": "2026-11-29",
-      "title": "Max und Moritz",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "3d4eddd9c30e03cb",
-      "date": "2026-11-29",
-      "title": "KLÖTZE KLOTZEN 3.0",
-      "place": "Museum in der Klostermühle, Museum Söflingen",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "fa2bea2ab2f39616",
-      "date": "2026-11-29",
-      "title": "Mobilität im Wandel",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7571bdd2ecd678fc",
-      "date": "2026-11-29",
-      "title": "Die Schöne und das Biest - das Musical",
-      "place": "Edwin-Scharff-Haus",
-      "genre": "Bühne",
-      "time": "15:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "543f5cb4608c5dd5",
-      "date": "2026-11-29",
-      "title": "Atelier Coloré",
-      "place": "Studentencafé",
-      "genre": "Konzerte",
-      "time": "16:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "cfa00efc85dbc09d",
-      "date": "2026-11-29",
-      "title": "Hach, bin ich wieder ein Schelm",
-      "place": "Theater Neu-Ulm",
-      "genre": "Konzerte",
-      "time": "16:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "8117f065f7cf10d9",
-      "date": "2026-11-29",
-      "title": "Die Jurte auf dem Weihnachtsmarkt",
-      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "4b45694ffe31291a",
-      "date": "2026-11-29",
-      "title": "Märchenjurte Mittelalterlicher Weihnachtsmarkt Neu-Ulm",
-      "place": "Märchenjurte - Neu-Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "6f45998e4ba08d1d",
-      "date": "2026-11-29",
-      "title": "Märchenjurte Neu-Ulm für Erwachsene: Von Licht und Dunkelheit",
-      "place": "Märchenjurte - Neu-Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "dba8fcd137c3baa5",
-      "date": "2026-11-29",
-      "title": "November",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "19:00",
-      "url": "https://www.theater-ulm.de/orte#grosses-haus",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "035a5fabf346140d",
-      "date": "2026-11-29",
-      "title": "Wie es euch gefällt",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1237a2ba1ad98e2e",
-      "date": "2026-11-29",
-      "title": "SCHUKRAFTS WUNDERTÜTE",
-      "place": "Gasthaus zum Lamm",
-      "genre": "Konzerte",
-      "time": "19:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "a17a12a61ede9a73",
       "date": "2026-11-30",
       "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -306,17 +20,6 @@
       "genre": "Konzerte",
       "time": "10:00",
       "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c27b935659339686",
-      "date": "2026-11-30",
-      "title": "Max und Moritz",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "11:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/max-und-moritz",
       "details": "",
       "end": null
     },
@@ -581,17 +284,6 @@
       "genre": "Club",
       "time": "",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5684",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "03db8be111a6e574",
-      "date": "2026-12-05",
-      "title": "NIKOLAUS UNPLUGGED",
-      "place": "Bonanzbar",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://bonanzbar.jimdofree.com/",
       "details": "",
       "end": null
     },
@@ -1223,6 +915,17 @@
       "end": null
     },
     {
+      "id": "b1d4b0e1b19bb086",
+      "date": "2026-12-20",
+      "title": "Weihnachtsoratorium Bach und Saint-Saens, Münsterkantorei Ulm",
+      "place": "Pauluskirche",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.pauluskirche-ulm.de/termine/weihnachtsoratorium-bach-und-saint-saens-muensterkantorei-ulm.html",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "ffef3c5316f2d48f",
       "date": "2026-12-20",
       "title": "Max und Moritz",
@@ -1685,9 +1388,9 @@
       "end": null
     },
     {
-      "id": "6201638c600ae5ec",
+      "id": "24017972cab5e6f2",
       "date": "2027-01-11",
-      "title": "ROXY singt! Aus voller Kehle für die Seele",
+      "title": "ROXY singt! — AUSVERKAUFT Aus voller Kehle für die Seele",
       "place": "ROXY Ulm",
       "genre": "Bühne",
       "time": "20:00",
@@ -2235,6 +1938,17 @@
       "end": null
     },
     {
+      "id": "bdedd58582a10076",
+      "date": "2027-02-06",
+      "title": "Together in Motion",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:30",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/together-in-motion-tanz",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "8a8a784af9eec193",
       "date": "2027-02-06",
       "title": "Lemony Rug",
@@ -2254,6 +1968,17 @@
       "time": "20:30",
       "url": "https://www.club-manufaktur.de/event/mothers-cake-a-support-yeast-machine-d/",
       "details": "Es gibt Bands, die verwalten ihr Erbe. Und dann gibt es Mother’s Cake. Für diese Band ist Stillstand kein Zustand, sondern ein künstlerischer Verrat.",
+      "end": null
+    },
+    {
+      "id": "62c555e2128cd6aa",
+      "date": "2027-02-07",
+      "title": "Eugen Onegin",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/eugen-onegin",
+      "details": "",
       "end": null
     },
     {
@@ -2598,6 +2323,17 @@
       "end": null
     },
     {
+      "id": "ab8d240e265d508b",
+      "date": "2027-06-05",
+      "title": "| DOORS 14:00",
+      "place": "Bonanzbar",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://bonanzbar.jimdofree.com/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "7802a18bcb8e6347",
       "date": "2027-06-19",
       "title": "DAN MANGAN (CAN)",
@@ -2657,7 +2393,7 @@
       "name": "ROXY Ulm",
       "url": "https://www.roxy.ulm.de/programm/programm.php",
       "state": "ok",
-      "count": 36,
+      "count": 35,
       "note": ""
     },
     {
@@ -2691,9 +2427,9 @@
     {
       "name": "Pauluskirche",
       "url": "https://www.pauluskirche-ulm.de/kirchen-musik.html",
-      "state": "needs_parser",
-      "count": 0,
-      "note": "Seite erreichbar, aber keine zuverlässig erkannten zukünftigen Termine"
+      "state": "ok",
+      "count": 1,
+      "note": ""
     },
     {
       "name": "DONAU 3 FM",
@@ -2747,9 +2483,9 @@
     {
       "name": "Pfleghof Langenau",
       "url": "https://www.langenau.de/de/erleben/pfleghof/veranstaltung",
-      "state": "error",
+      "state": "needs_parser",
       "count": 0,
-      "note": "HTTPSConnectionPool(host='www.langenau.de', port=443): Max retries exceeded with url: /de/erleben/pfleghof/veranstaltung (Caused by NewConne"
+      "note": "Seite erreichbar, aber keine zuverlässig erkannten zukünftigen Termine"
     },
     {
       "name": "Veranstaltungskalender Ulm/Neu-Ulm",
@@ -2769,7 +2505,7 @@
       "name": "Theater Ulm",
       "url": "https://www.theater-ulm.de/spielplan",
       "state": "ok",
-      "count": 101,
+      "count": 100,
       "note": ""
     },
     {
@@ -2804,7 +2540,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 31,
+      "count": 3,
       "note": ""
     },
     {
