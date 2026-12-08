@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T17:09:06.217784+00:00",
+  "generatedAt": "2026-12-08T16:50:12.388981+00:00",
   "events": [
     {
-      "id": "d63ca4e805c15eab",
-      "date": "2026-12-06",
-      "title": "Oratorienchor Ulm",
-      "place": "Pauluskirche",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.pauluskirche-ulm.de/termine/oratorienchor-ulm-3.html",
+      "id": "a216bcce793b1a5c",
+      "date": "2026-12-07",
+      "title": "ROXY singt! — AUSVERKAUFT Aus voller Kehle für die Seele",
+      "place": "ROXY Ulm",
+      "genre": "Bühne",
+      "time": "20:00",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5517",
       "details": "",
       "end": null
     },
     {
-      "id": "a0c3d5bb3dfe2f46",
-      "date": "2026-12-07",
+      "id": "a97c9ef801d22c4a",
+      "date": "2026-12-08",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -22,72 +22,6 @@
       "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
       "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
       "end": "2027-02-07"
-    },
-    {
-      "id": "fcb1cdde924cea91",
-      "date": "2026-12-07",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "8b0139fb52ef4e47",
-      "date": "2026-12-07",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "9977fcc04456292d",
-      "date": "2026-12-07",
-      "title": "Die Jurte auf dem Weihnachtsmarkt",
-      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "5c3e89b3acac74d4",
-      "date": "2026-12-07",
-      "title": "Ein neues Kapitel-wir stellen vier neue Bücher vor",
-      "place": "Café Aegis",
-      "genre": "Konzerte",
-      "time": "19:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a216bcce793b1a5c",
-      "date": "2026-12-07",
-      "title": "ROXY singt!",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "3f0f653fc8abf6e0",
-      "date": "2026-12-07",
-      "title": "FUCKIN' MONDAY: Getränkebörse!",
-      "place": "Hinteres Kreuz",
-      "genre": "Konzerte",
-      "time": "21:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
     },
     {
       "id": "dc8485fec4b79945",
@@ -266,25 +200,212 @@
       "end": null
     },
     {
+      "id": "b95db9b67cd24021",
+      "date": "2026-12-09",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9ecad639b1de91ec",
+      "date": "2026-12-09",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cfa7e30784db1d7f",
+      "date": "2026-12-09",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "1e812a2bf97942ab",
+      "date": "2026-12-09",
+      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "474fdfcd8a686b26",
+      "date": "2026-12-09",
+      "title": "Das Grüffelokind",
+      "place": "Altes Theater Ulm",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7a4e5439d95f9216",
+      "date": "2026-12-09",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "62466a7771966ebf",
+      "date": "2026-12-09",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d770c3de855426fd",
+      "date": "2026-12-09",
+      "title": "Stadtgeschichtliche Dauerausstellung",
+      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2c55e6466d3ef92f",
+      "date": "2026-12-09",
+      "title": "\"Wunschzettel 5.0\" XMAS-Show",
+      "place": "VW ART Gallery",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "5e42ac38f5df278c",
+      "date": "2026-12-09",
+      "title": "P12 im Advent",
+      "place": "Ulmer Münster",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "90d971ed715f7376",
+      "date": "2026-12-09",
+      "title": "ARTvent",
+      "place": "Galerie Tobias Schrade",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "57e0602799894d87",
+      "date": "2026-12-09",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b61285bedbf5f227",
+      "date": "2026-12-09",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2e2390fe88959d46",
+      "date": "2026-12-09",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c01f47c380d97a17",
+      "date": "2026-12-09",
+      "title": "Die Jurte auf dem Weihnachtsmarkt",
+      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "16:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2171e1854acfb704",
+      "date": "2026-12-09",
+      "title": "Kultur auf Stufen: Winterjazz mit Klavier und Saxophon",
+      "place": "Freilichtforum der Stadtbibliothek Ulm",
+      "genre": "Konzerte",
+      "time": "18:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b8e51da5a9c6fd21",
+      "date": "2026-12-09",
+      "title": "Abendjurte für Erwachsene",
+      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "3776b8430973b734",
       "date": "2026-12-09",
       "title": "Die schönste Version",
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "19:30",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/die-schoenste-version",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
     {
-      "id": "edabbb411a976311",
+      "id": "7bd924fdd392fd5b",
       "date": "2026-12-09",
-      "title": "MAUSTETYTÖT (FIN) – Itken jos mua huvittaa Tour 2026",
-      "place": "Club Manufaktur",
+      "title": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
+      "place": "Kath. Pfarrheim",
       "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/maustetytoet-fin-2/",
-      "details": "Maustetytöt kreieren einen unverwechselbaren Sound, der unwiderstehlich eingängige Melodien mit eindrucksvoll realistischen, emotional berührenden Texten verbindet.",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
       "end": null
     },
     {
@@ -296,17 +417,6 @@
       "time": "19:30",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5660",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "502e043a007c44a2",
-      "date": "2026-12-10",
-      "title": "Jörg Kronauer liest aus und diskutiert über: „Die Brandleger – Der Vormarsch der transatlantischen Rechten“",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "19:30",
-      "url": "https://www.club-manufaktur.de/event/joerg-kronauer-liest-aus-und-diskutiert-ueber-die-brandleger-der-vormarsch-der-transatlantischen-rechten/",
-      "details": "„Keinen Platz für Brandmauern\" dürfe es in Europa mehr geben, stärkte US-Vizepräsident JD Vance Anfang 2025 der AfD den Rücken.",
       "end": null
     },
     {
@@ -794,17 +904,6 @@
       "end": null
     },
     {
-      "id": "ad70b16265c78926",
-      "date": "2026-12-19",
-      "title": "DIE HOCHSTAPLER (F/I/D) – Jazz",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/die-hochstapler-f-i-d-jazz-2/",
-      "details": "Pierre Borel - Saxophon Antonio Borghini - Kontrabass Louis Laurain - Trompete Hannes Lingens - Schlagzeug Seit 2011 arbeiten Pierre Borel, Louis Laurain, Antonio Borghini und Hannes Lingens als Die Hochstapler zusammen.",
-      "end": null
-    },
-    {
       "id": "b1d4b0e1b19bb086",
       "date": "2026-12-20",
       "title": "Weihnachtsoratorium Bach und Saint-Saens, Münsterkantorei Ulm",
@@ -956,17 +1055,6 @@
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/kipppunkte",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "1d2b2a214545227d",
-      "date": "2026-12-25",
-      "title": "XMAS Party feat. DJ Major Tom",
-      "place": "Club Manufaktur",
-      "genre": "Club",
-      "time": "22:00",
-      "url": "https://www.club-manufaktur.de/event/xmas-party-feat-dj-major-tom-5/",
-      "details": "Tickets werden in der Club Kneipe verkauft am Fr., 11.12.2026 und am Sa.,12.12.2026, jeweils ab 18 Uhr. Preis: 15€ Einlass nur mit Ticket aus dem Vorverkauf! Einlass ab 18 Jahren! KEINE ABENDKASSE!",
       "end": null
     },
     {
@@ -1278,17 +1366,6 @@
       "end": null
     },
     {
-      "id": "1fef5ac3f8f45556",
-      "date": "2027-01-05",
-      "title": "80er-90er-2000er-2010er Party feat. DJ Major Tom",
-      "place": "Club Manufaktur",
-      "genre": "Club",
-      "time": "22:00",
-      "url": "https://www.club-manufaktur.de/event/80er-90er-2000er-2010er-party-feat-dj-major-tom-3/2027-01-05/",
-      "details": "Einlass ab 22 Uhr! Einlass ab 18 Jahren!",
-      "end": null
-    },
-    {
       "id": "2ef617a510c69a7d",
       "date": "2027-01-06",
       "title": "Neujahrskonzert 2027",
@@ -1454,17 +1531,6 @@
       "end": null
     },
     {
-      "id": "02c4c9170c865baa",
-      "date": "2027-01-15",
-      "title": "FRIEDEMANN WEISE – Satire suchen ein Zuhause – Kabarett",
-      "place": "Club Manufaktur",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.club-manufaktur.de/event/friedemann-weise-satire-suchen-ein-zuhause-kabarett/",
-      "details": "Satire darf alles. Außer sterben! Wenn die Satire stirbt, hat der Mensch nur noch vier Jahre zu leben“, sagte Albert Einstein mit einem Kaffee in der Hand zu seiner Katze.",
-      "end": null
-    },
-    {
       "id": "36dc086bfeb30262",
       "date": "2027-01-15",
       "title": "Science Slam — AUSVERKAUFT Wissenschaft unterhaltsam!",
@@ -1506,17 +1572,6 @@
       "time": "20:00",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5742",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "6ffa29d46fcd43eb",
-      "date": "2027-01-16",
-      "title": "SIGRID AFTRET’S JET TRIO – SIGRID AFTRET – TOM BOIZOT – LOUP GODFROY (NOR/FR) – Jazz",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/sigrid-aftrets-jet-trio-sigrid-aftret-tom-boizot-loup-godfroy-nor-fr-jazz/",
-      "details": "Sigrid Aftret - Kompositionen, Tenorsaxophon, Flöte und Elektronik Tom Boizot - Kontrabass Loup Godfroy - Schlagzeug und Volca (Synthesizer) Das JET TRIO ist eine französisch-norwegische Jazzband um die Saxophonistin …",
       "end": null
     },
     {
@@ -1726,17 +1781,6 @@
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/theaterfreunde-im-gespraech-2627",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "4ea8d76c139fd3fe",
-      "date": "2027-01-28",
-      "title": "WOLFGANG SCHORLAU liest aus „Das kalte Werk“",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.club-manufaktur.de/event/wolfgang-schorlau-liest-aus-das-kalte-werk/",
-      "details": "Wolfgang Schorlaus neuer Roman handelt von der Frage, was für uns alle auf dem Spiel steht, von den Schatten der Vergangenheit und von den brutalen Arbeitsbedingungen der Zukunft – oder ist es längst die Gegenwart?",
       "end": null
     },
     {
@@ -1971,17 +2015,6 @@
       "end": null
     },
     {
-      "id": "29aa2fbdfa73e939",
-      "date": "2027-02-05",
-      "title": "GET WELL SOON (D)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/get-well-soon-d-2/",
-      "details": "Auf seinem zweiten Album im Jahr 2026 unternimmt Konstantin Gropper aka. Get Well Soon den Versuch, KI in den künstlerischen Schaffensprozess zu integrieren, statt sie nur pauschal zu verteufeln.",
-      "end": null
-    },
-    {
       "id": "5f40d8f9de4b0cdf",
       "date": "2027-02-06",
       "title": "Magic – die (fast) fantastischen Fünf",
@@ -2034,17 +2067,6 @@
       "time": "20:00",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5743",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "853c301fd1ec7a42",
-      "date": "2027-02-06",
-      "title": "MOTHER’S CAKE (A) – Support: Yeast Machine (D)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/mothers-cake-a-support-yeast-machine-d/",
-      "details": "Es gibt Bands, die verwalten ihr Erbe. Und dann gibt es Mother’s Cake. Für diese Band ist Stillstand kein Zustand, sondern ein künstlerischer Verrat.",
       "end": null
     },
     {
@@ -2334,17 +2356,6 @@
       "end": null
     },
     {
-      "id": "c41886d51631e022",
-      "date": "2027-02-19",
-      "title": "JOAN AS POLICE WOMAN (USA) – 20 Years of Real Life Tour",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/joan-as-police-woman-usa-2/",
-      "details": "New York Citys beste Musikerin feiert das 20-jährige Jubiläum ihres beeindruckenden Debütalbums „Real Life“ aus dem Jahr 2006 mit exklusiven Trio-Konzerten.",
-      "end": null
-    },
-    {
       "id": "e083f4cc515accf5",
       "date": "2027-02-20",
       "title": "GenYXb",
@@ -2422,17 +2433,6 @@
       "end": null
     },
     {
-      "id": "7f7e009992260bb7",
-      "date": "2027-02-25",
-      "title": "THE KLITTENS (NL)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/the-klittens-nl/",
-      "details": "The Klittens sind eine fünfköpfige all female Band, die ihre Liebe zur Popmusik mit düsteren Klängen und einer Punk-Attitüde verbindet.",
-      "end": null
-    },
-    {
       "id": "735314d262ed5217",
       "date": "2027-02-26",
       "title": "Caveman Du sammeln - ich jagen!",
@@ -2499,50 +2499,6 @@
       "end": null
     },
     {
-      "id": "45c8b2e08e279464",
-      "date": "2027-03-13",
-      "title": "DE STAAT (NL)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/de-staat-nl/",
-      "details": "De Staat hat sich einen Ruf als eine der innovativsten und mutigsten Live-Bands Europas erarbeitet. Die Band hat immer wieder die Grenzen dessen verschoben, was eine Rockband sein kann.",
-      "end": null
-    },
-    {
-      "id": "04f93e8da531cea2",
-      "date": "2027-03-19",
-      "title": "BIRD CALLS (D/FR/NOR) – Matthias Müller – Laure Boer – Paal Nilssen-Love – Jazz",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/bird-calls-d-fr-nor-matthias-mueller-laure-boer-paal-nilssen-love-jazz/",
-      "details": "Matthias Müller – Posaune Laure Boer – Dan Bau (vietnamesisches Monochord), Elektronik Paal Nilssen-Love – Schlagzeug, Gongs, Percussion Mit dem für seine außergewöhnlichen Spieltechniken bekannten Berliner Posaunist …",
-      "end": null
-    },
-    {
-      "id": "e0b19d1f170d88de",
-      "date": "2027-03-20",
-      "title": "DIE STERNE (D)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/die-sterne-d-3/",
-      "details": "Das neue Album „Wenn es Liebe ist“ von Die Sterne versammelt vertraute Indiepop-Momente im typischen Sterne-Sound, aber auch unerwartete Neuerfindungen.",
-      "end": null
-    },
-    {
-      "id": "4daa3797c40987f9",
-      "date": "2027-03-25",
-      "title": "DESPERATE JOURNALIST (UK)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/desperate-journalist-uk/",
-      "details": "Desperate Journalist haben sich mit ihrer unverwechselbaren Mischung aus Post-Punk und modernem Indie-Rock inzwischen eine treue Fangemeinde aufgebaut.",
-      "end": null
-    },
-    {
       "id": "6526ba853bfdbe53",
       "date": "2027-03-27",
       "title": "COLDHEART – A Tribute to Rock Classics",
@@ -2562,17 +2518,6 @@
       "time": "20:30",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/coldheart-rock-classics-live-27-03-2027/",
       "details": "COLDHEART nimmt euch mit auf eine Zeitreise durch die goldene Ära des Rock.",
-      "end": null
-    },
-    {
-      "id": "80840c86141a2f23",
-      "date": "2027-04-02",
-      "title": "FIONN REGAN (IRL)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/fionn-regan-irl/",
-      "details": "Fionn Regan gehört zu den eigenständigsten Singer-Songwritern der irischen Musikszene. Seit seinem 2006 erschienenen Debüt „The End of History“, das für den Mercury Prize nominiert wurde, entwickelt er eine Musik, die …",
       "end": null
     },
     {
@@ -2620,28 +2565,6 @@
       "end": null
     },
     {
-      "id": "57cbe720cb54f0f6",
-      "date": "2027-04-10",
-      "title": "THE SLOW SHOW (UK)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/the-slow-show-uk/",
-      "details": "Die britische Band The Slow Show schlägt ein neues Kapitel auf: Mit „Call It All“ kündigt die Band ihr mittlerweile sechstes Studioalbum an. Gleichzeitig zeigt sie sich musikalisch so vielseitig und mutig wie nie zuvor.",
-      "end": null
-    },
-    {
-      "id": "07e615552667dbee",
-      "date": "2027-04-15",
-      "title": "GISBERT ZU KNYPHAUSEN (D)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/gisbert-zu-knyphausen-d-3/",
-      "details": "„Lieder von dem was da ist und dem was nicht da ist“, das neue Album von Gisbert zu Knyphausen, beginnt auf wunderschöne Weise trügerisch: in einem perfekten Moment, in den gerade in ihrer Abwesenheit dann doch wieder …",
-      "end": null
-    },
-    {
       "id": "6ded1e4194ed363b",
       "date": "2027-04-17",
       "title": "Wild Gunman",
@@ -2653,17 +2576,6 @@
       "end": null
     },
     {
-      "id": "434263706c6ac8ad",
-      "date": "2027-04-23",
-      "title": "NICHTSEATTLE (D) – Große Liebe Tour 2027",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/nichtseattle-d/",
-      "details": "Sie ist eine der außergewöhnlichsten Songschreiberinnen unserer Zeit und spätestens seit ihrem im April 2024 erschienen Doppelalbum „HAUS“ nicht mehr aus der Kulturlandschaft wegzudenken: Katharina Kollmann aka …",
-      "end": null
-    },
-    {
       "id": "239d7626a9d102b7",
       "date": "2027-04-24",
       "title": "Don't Eat Cats",
@@ -2672,28 +2584,6 @@
       "time": "",
       "url": "https://www.stellwerk-schelklingen.com/",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "ad1f867491cdab1d",
-      "date": "2027-04-24",
-      "title": "MOTORPSYCHO (NOR)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/motorpsycho-nor-3/",
-      "details": "Meine Damen und Herren – macht euch bereit für die Show! Im März und April nächsten Jahres ist es wieder so weit: Wir schminken uns die Gesichter, polieren unsere Schuhe und gehen erneut auf Tour!",
-      "end": null
-    },
-    {
-      "id": "d061cf88124899c8",
-      "date": "2027-04-30",
-      "title": "MOOP MAMA (D) – Musik mit Maschine Tour 2027",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/moop-mama-d-musik-mit-maschine-tour-2027/",
-      "details": "Hey, wir sind Moop Mama. Die Band, die Mutter des „Urban Brass“. Ihr kennt uns von Anfang an? Vergesst alles! Ihr seid ganz neu dazugekommen? Vergesst alles! Ihr habt keine Ahnung? Seid gespannt... Wir gehen auf Tour.",
       "end": null
     },
     {
@@ -2741,28 +2631,6 @@
       "end": null
     },
     {
-      "id": "10c53c05f45f6664",
-      "date": "2027-05-21",
-      "title": "THE OUTSKIRTS + MARTA WARELIS – Dave Rempis, Ingebrigt Håker-Flaten, Frank Rosaly, Marta Warelis (USA/NOR/PL) – Jazz",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/the-outskirts-marta-warelis-dave-rempis-ingebrigt-haker-flaten-frank-rosaly-marta-warelis-usa-nor-pl-jazz/",
-      "details": "Dave Rempis – Saxophone Ingebrigt Håker-Flaten – Kontrabass Frank Rosaly – Schlagzeug Marta Warelis - Klavier The Outskirts ist mehr als eine Band: Sie sind eine Gemeinschaft von Gleichgesinnten, die über Jahrzehnte …",
-      "end": null
-    },
-    {
-      "id": "c8f789a1e4d0954b",
-      "date": "2027-05-28",
-      "title": "HYPOMANIAC (ARG/PT/F) – CAMILA NEBBIA – GONÇALO ALMEIDA – SYLVAIN DARRIFOURCQ – Jazz",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/hypomaniac-arg-pt-f/",
-      "details": "Camila Nebbia – Tenorsaxophon Gonçalo Almeida – Kontrabass Sylvain Darrifourcq – Schlagzeug Wenn drei einzigartige Stimmen im unberechenbaren Terrain des Free Jazz aufeinandertreffen, lösen sich Grenzen auf und rohe …",
-      "end": null
-    },
-    {
       "id": "b3e5ce0dde0d38e4",
       "date": "2027-06-05",
       "title": "Gentle Minds",
@@ -2782,39 +2650,6 @@
       "time": "",
       "url": "https://bonanzbar.jimdofree.com/",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "7802a18bcb8e6347",
-      "date": "2027-06-19",
-      "title": "DAN MANGAN (CAN)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/dan-mangan-can-2/",
-      "details": "Dan Mangan ist ein vielfach ausgezeichneter Musiker und Songwriter, der bereits zweimal mit dem JUNO Award geehrt und dreimal für den renommierten Polaris Music Prize nominiert wurde.",
-      "end": null
-    },
-    {
-      "id": "c62bcb88f9594b5f",
-      "date": "2027-10-16",
-      "title": "DEKKER (USA)",
-      "place": "Club Manufaktur",
-      "genre": "Konzerte",
-      "time": "20:30",
-      "url": "https://www.club-manufaktur.de/event/dekker-usa-2/",
-      "details": "Dekker ist das Soloprojekt des amerikanischen Songwriters Brookln Dekker, der heute im britischen Nottingham lebt.",
-      "end": null
-    },
-    {
-      "id": "92ec8b92c716b59d",
-      "date": "2027-12-04",
-      "title": "CLAUDIA PICHLER – Kopfnuss und Konterbier – Kabarett aus Bayern",
-      "place": "Club Manufaktur",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.club-manufaktur.de/event/claudia-pichler-kopfnuss-und-konterbier-kabarett-aus-bayern/",
-      "details": "Claudia Pichler ist ein Unikum: Die Münchnerin wirkt auf den ersten Blick so sanft und charmant wie ein Frühlingsmorgen, seziert in feiner Sprache mit bairischem Einschlag allzu menschliche Abgründe und beherrscht dabei …",
       "end": null
     }
   ],
@@ -2850,9 +2685,9 @@
     {
       "name": "Club Manufaktur",
       "url": "https://www.club-manufaktur.de/kategorie/alle-events/",
-      "state": "ok",
-      "count": 29,
-      "note": ""
+      "state": "error",
+      "count": 0,
+      "note": "503 Server Error: Service Unavailable for url: https://www.club-manufaktur.de/kategorie/alle-events/"
     },
     {
       "name": "Birkenried",
@@ -2879,7 +2714,7 @@
       "name": "Pauluskirche",
       "url": "https://www.pauluskirche-ulm.de/kirchen-musik.html",
       "state": "ok",
-      "count": 8,
+      "count": 7,
       "note": ""
     },
     {
@@ -2991,7 +2826,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 21,
+      "count": 34,
       "note": ""
     },
     {
