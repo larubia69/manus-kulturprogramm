@@ -1,20 +1,9 @@
 {
-  "generatedAt": "2026-12-08T16:50:12.388981+00:00",
+  "generatedAt": "2026-12-09T19:03:17.863838+00:00",
   "events": [
     {
-      "id": "a216bcce793b1a5c",
-      "date": "2026-12-07",
-      "title": "ROXY singt! — AUSVERKAUFT Aus voller Kehle für die Seele",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5517",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a97c9ef801d22c4a",
-      "date": "2026-12-08",
+      "id": "fcb31f281c7cb023",
+      "date": "2026-12-09",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -22,171 +11,6 @@
       "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
       "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
       "end": "2027-02-07"
-    },
-    {
-      "id": "dc8485fec4b79945",
-      "date": "2026-12-08",
-      "title": "Das Grüffelokind",
-      "place": "Altes Theater Ulm",
-      "genre": "Konzerte",
-      "time": "09:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "468201bac2bbff69",
-      "date": "2026-12-08",
-      "title": "GRÜN kann ab und zu auch sehr skurril sein",
-      "place": "MSZU - Müller Schießzentrum Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c90bd7ede5ebc334",
-      "date": "2026-12-08",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "874525022a33471a",
-      "date": "2026-12-08",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "2e9e2711e6f4c6d0",
-      "date": "2026-12-08",
-      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "e9cf64164d8792d9",
-      "date": "2026-12-08",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "81d8a645960bb6a3",
-      "date": "2026-12-08",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7fd8ab4d1e28f14c",
-      "date": "2026-12-08",
-      "title": "Stadtgeschichtliche Dauerausstellung",
-      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "6972be78c7b085d8",
-      "date": "2026-12-08",
-      "title": "P12 im Advent",
-      "place": "Ulmer Münster",
-      "genre": "Konzerte",
-      "time": "12:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "738087db01c4fd46",
-      "date": "2026-12-08",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "6fa39eb59de8dad3",
-      "date": "2026-12-08",
-      "title": "Die Jurte auf dem Weihnachtsmarkt",
-      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "4274077c7c5fa813",
-      "date": "2026-12-08",
-      "title": "Früh übt sich!",
-      "place": "Musikschule der Stadt Ulm",
-      "genre": "Konzerte",
-      "time": "18:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "4c7259402e29613e",
-      "date": "2026-12-08",
-      "title": "Hanuman Chalisa und Aarti",
-      "place": "Sri Neem Karoli Baba Mandir",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "798756fbc1c0f726",
-      "date": "2026-12-08",
-      "title": "Lesung & Gespräch mit Bestsellerautor (\"Unter Heiden\") Tobias Haberl über sein neues Essay- und Debattenbuch \"Mut - ein Weckruf in bangen Zeiten\"",
-      "place": "Buchhandlung Jastram",
-      "genre": "Literatur",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f84945cfcb42d1a6",
-      "date": "2026-12-08",
-      "title": "Abendjurte für Erwachsene",
-      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "19:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
     },
     {
       "id": "c3139e518d166463",
@@ -409,14 +233,256 @@
       "end": null
     },
     {
-      "id": "f7da8479d3993e51",
+      "id": "edabbb411a976311",
+      "date": "2026-12-09",
+      "title": "MAUSTETYTÖT (FIN) – Itken jos mua huvittaa Tour 2026",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/maustetytoet-fin-2/",
+      "details": "Maustetytöt kreieren einen unverwechselbaren Sound, der unwiderstehlich eingängige Melodien mit eindrucksvoll realistischen, emotional berührenden Texten verbindet.",
+      "end": null
+    },
+    {
+      "id": "7b8358213b1aedc1",
       "date": "2026-12-10",
-      "title": "AVATAR — Ausverkauft Don’t Go In The Forest `26",
-      "place": "ROXY Ulm",
+      "title": "Das Grüffelokind",
+      "place": "Altes Theater Ulm",
+      "genre": "Konzerte",
+      "time": "09:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "993a021a6ad1fd0a",
+      "date": "2026-12-10",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "69a41eb77c8c1cb0",
+      "date": "2026-12-10",
+      "title": "Konrad oder das Kind aus der Konservenbüchse von Christine Nöstlinger",
+      "place": "Lindenhalle Ehingen(Donau)",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c7594975f8d49fa7",
+      "date": "2026-12-10",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "1e28c082a7ecdac3",
+      "date": "2026-12-10",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2c300f1ff6b1bace",
+      "date": "2026-12-10",
+      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "a38bf36d4b988b1f",
+      "date": "2026-12-10",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "e59b408a80f914c0",
+      "date": "2026-12-10",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "1a11debe1b5ca084",
+      "date": "2026-12-10",
+      "title": "Stadtgeschichtliche Dauerausstellung",
+      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b00e3bf92923d65c",
+      "date": "2026-12-10",
+      "title": "\"Wunschzettel 5.0\" XMAS-Show",
+      "place": "VW ART Gallery",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "39b24faa7d196b67",
+      "date": "2026-12-10",
+      "title": "P12 im Advent",
+      "place": "Ulmer Münster",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "87174a31f53a25a2",
+      "date": "2026-12-10",
+      "title": "ARTvent",
+      "place": "Galerie Tobias Schrade",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "5f2460b00811389e",
+      "date": "2026-12-10",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "75bf9052a13492d4",
+      "date": "2026-12-10",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f5ecf2d19e9df0f9",
+      "date": "2026-12-10",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cbb718742b0abadc",
+      "date": "2026-12-10",
+      "title": "heimaT",
+      "place": "PUTTE - Projektraum für aktuelle Kunst in Neu-Ulm",
+      "genre": "Konzerte",
+      "time": "16:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "6e9274b6bf9fc285",
+      "date": "2026-12-10",
+      "title": "Die Jurte auf dem Weihnachtsmarkt",
+      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "16:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9e2d1a57e5b7f72b",
+      "date": "2026-12-10",
+      "title": "Märchenjurte Mittelalterlicher Weihnachtsmarkt Neu-Ulm",
+      "place": "Märchenjurte - Neu-Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "16:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3239b0d1337c3b32",
+      "date": "2026-12-10",
+      "title": "Öffentliche Führung im Museum \"Die Einsteins\"",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "17:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "195a67be47658272",
+      "date": "2026-12-10",
+      "title": "Erzählkunst live! Geschichten von klirrender Kälte und wohliger Wärme",
+      "place": "EinsteinHaus - Ulmer Volkshochschule",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3ec2a5a01162a53e",
+      "date": "2026-12-10",
+      "title": "Musischer Tag des Musischen Zentrums der Universität Ulm 2026",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "502e043a007c44a2",
+      "date": "2026-12-10",
+      "title": "Jörg Kronauer liest aus und diskutiert über: „Die Brandleger – Der Vormarsch der transatlantischen Rechten“",
+      "place": "Club Manufaktur",
       "genre": "Konzerte",
       "time": "19:30",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5660",
-      "details": "",
+      "url": "https://www.club-manufaktur.de/event/joerg-kronauer-liest-aus-und-diskutiert-ueber-die-brandleger-der-vormarsch-der-transatlantischen-rechten/",
+      "details": "„Keinen Platz für Brandmauern\" dürfe es in Europa mehr geben, stärkte US-Vizepräsident JD Vance Anfang 2025 der AfD den Rücken.",
       "end": null
     },
     {
@@ -427,6 +493,50 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/unterm-junimond",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f789532718fb9dcf",
+      "date": "2026-12-10",
+      "title": "AVATAR",
+      "place": "ROXY Ulm",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7a2c8edfc33652e3",
+      "date": "2026-12-10",
+      "title": "Dr. Leon Windscheid",
+      "place": "ratiopharm arena",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "28cd04ac2f779140",
+      "date": "2026-12-10",
+      "title": "Wenn nicht wer du!",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "db124bb12950152e",
+      "date": "2026-12-10",
+      "title": "STUDY FEVER: Spätvorlesung",
+      "place": "Hinteres Kreuz",
+      "genre": "Literatur",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -475,17 +585,6 @@
       "end": null
     },
     {
-      "id": "37c40b9c09450c2d",
-      "date": "2026-12-11",
-      "title": "Ass-Dur — AUSVERKAUFT Süßer die Brüder nie klingen",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5482",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "2a1a65caff52b653",
       "date": "2026-12-11",
       "title": "Kipppunkte",
@@ -493,17 +592,6 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/kipppunkte",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7022e8aef2d91016",
-      "date": "2026-12-11",
-      "title": "OSKAR HAAG LOST CAUSE TOUR",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5525",
       "details": "",
       "end": null
     },
@@ -607,39 +695,6 @@
       "end": null
     },
     {
-      "id": "51660fc2de3169bd",
-      "date": "2026-12-12",
-      "title": "Poetry Slam — Moderiert von Ko Bylanzky Große Worte auf der großen Bühne",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5510",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "780740afe7be64d2",
-      "date": "2026-12-12",
-      "title": "Showbuddies — fast ausverkauft! Weihnachts-Special",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5713",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1996e6c02bbcd656",
-      "date": "2026-12-13",
-      "title": "Budenzauber — 11:00 — 16:00 H Last-Minute-Geschenke-Markt",
-      "place": "ROXY Ulm",
-      "genre": "Literatur",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5669",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "72643efaf1c32668",
       "date": "2026-12-13",
       "title": "Weihnachtskonzert Ulmer Spatzen JBU",
@@ -695,17 +750,6 @@
       "end": null
     },
     {
-      "id": "c4796414527f8ff5",
-      "date": "2026-12-14",
-      "title": "Open Stage — Moderation: Christian Langer Die Überraschungsshow",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5513",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "1e16dd2af56acea3",
       "date": "2026-12-15",
       "title": "Max und Moritz",
@@ -713,17 +757,6 @@
       "genre": "Bühne",
       "time": "11:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/max-und-moritz",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "2dcc8dbe330cc8e0",
-      "date": "2026-12-15",
-      "title": "Sondaschule — Support: Grade 2 „Wir bleiben Wach Tour“ 2026",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5665",
       "details": "",
       "end": null
     },
@@ -838,28 +871,6 @@
       "end": null
     },
     {
-      "id": "f87b3c837c919d24",
-      "date": "2026-12-18",
-      "title": "WAREHOUSE RAVE w/ POLTERGST | AVE | NIIKITA & more",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "21:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5754",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "de2732e77c2fe009",
-      "date": "2026-12-19",
-      "title": "HYPE WarmUp Session — Schon mal warm machen für HYPE! Bevor der Rest hinschaut",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5728",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "e24a0c2b862f985c",
       "date": "2026-12-19",
       "title": "JESUS GEORGE",
@@ -867,17 +878,6 @@
       "genre": "Konzerte",
       "time": "",
       "url": "https://bonanzbar.jimdofree.com/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "da161e7002cf6cca",
-      "date": "2026-12-19",
-      "title": "Schüttel dein Speck Mit Deejot Roterfreibeuter und Select.A.Tom",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5726",
       "details": "",
       "end": null
     },
@@ -901,6 +901,17 @@
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/kipppunkte",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "ad70b16265c78926",
+      "date": "2026-12-19",
+      "title": "DIE HOCHSTAPLER (F/I/D) – Jazz",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/die-hochstapler-f-i-d-jazz-2/",
+      "details": "Pierre Borel - Saxophon Antonio Borghini - Kontrabass Louis Laurain - Trompete Hannes Lingens - Schlagzeug Seit 2011 arbeiten Pierre Borel, Louis Laurain, Antonio Borghini und Hannes Lingens als Die Hochstapler zusammen.",
       "end": null
     },
     {
@@ -955,17 +966,6 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/a-christmas-carol-2026",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "dca8e3425b56aa85",
-      "date": "2026-12-22",
-      "title": "MiU – Szene Beben Musikerinitiative Ulm",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5740",
       "details": "",
       "end": null
     },
@@ -1055,6 +1055,17 @@
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/kipppunkte",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "1d2b2a214545227d",
+      "date": "2026-12-25",
+      "title": "XMAS Party feat. DJ Major Tom",
+      "place": "Club Manufaktur",
+      "genre": "Club",
+      "time": "22:00",
+      "url": "https://www.club-manufaktur.de/event/xmas-party-feat-dj-major-tom-5/",
+      "details": "Tickets werden in der Club Kneipe verkauft am Fr., 11.12.2026 und am Sa.,12.12.2026, jeweils ab 18 Uhr. Preis: 15€ Einlass nur mit Ticket aus dem Vorverkauf! Einlass ab 18 Jahren! KEINE ABENDKASSE!",
       "end": null
     },
     {
@@ -1187,39 +1198,6 @@
       "time": "20:00",
       "url": "https://dasgold.org/konzert/die-autos/",
       "details": "28.12.2026 | 20h | Ulm",
-      "end": null
-    },
-    {
-      "id": "b77e95d6ff0381ae",
-      "date": "2026-12-29",
-      "title": "VAN HOLZEN — Support: Heisskalt + Silk Jahresabschlusskonzert 2026",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5519",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "82b6f31538820868",
-      "date": "2026-12-31",
-      "title": "ROXY Silvester Show — Ausverkauft Zweite Show",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5722",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "70a64158b3d4d7f2",
-      "date": "2026-12-31",
-      "title": "ROXY Silvester Show — wenige Tickets übrig! Erste Show mit Ariane Müller und Gästen",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5721",
-      "details": "",
       "end": null
     },
     {
@@ -1366,6 +1344,17 @@
       "end": null
     },
     {
+      "id": "1fef5ac3f8f45556",
+      "date": "2027-01-05",
+      "title": "80er-90er-2000er-2010er Party feat. DJ Major Tom",
+      "place": "Club Manufaktur",
+      "genre": "Club",
+      "time": "22:00",
+      "url": "https://www.club-manufaktur.de/event/80er-90er-2000er-2010er-party-feat-dj-major-tom-3/2027-01-05/",
+      "details": "Einlass ab 22 Uhr! Einlass ab 18 Jahren!",
+      "end": null
+    },
+    {
       "id": "2ef617a510c69a7d",
       "date": "2027-01-06",
       "title": "Neujahrskonzert 2027",
@@ -1476,17 +1465,6 @@
       "end": null
     },
     {
-      "id": "24017972cab5e6f2",
-      "date": "2027-01-11",
-      "title": "ROXY singt! — AUSVERKAUFT Aus voller Kehle für die Seele",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5734",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "e9af7a8f2125e4e2",
       "date": "2027-01-14",
       "title": "Magic – die (fast) fantastischen Fünf",
@@ -1494,17 +1472,6 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/magic-die-fast-fantastischen-fuenf",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "8a70979e6f27a27d",
-      "date": "2027-01-14",
-      "title": "Helene Bockhorst LEBEFRAU",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5446",
       "details": "",
       "end": null
     },
@@ -1531,14 +1498,14 @@
       "end": null
     },
     {
-      "id": "36dc086bfeb30262",
+      "id": "02c4c9170c865baa",
       "date": "2027-01-15",
-      "title": "Science Slam — AUSVERKAUFT Wissenschaft unterhaltsam!",
-      "place": "ROXY Ulm",
+      "title": "FRIEDEMANN WEISE – Satire suchen ein Zuhause – Kabarett",
+      "place": "Club Manufaktur",
       "genre": "Bühne",
       "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5749",
-      "details": "",
+      "url": "https://www.club-manufaktur.de/event/friedemann-weise-satire-suchen-ein-zuhause-kabarett/",
+      "details": "Satire darf alles. Außer sterben! Wenn die Satire stirbt, hat der Mensch nur noch vier Jahre zu leben“, sagte Albert Einstein mit einem Kaffee in der Hand zu seiner Katze.",
       "end": null
     },
     {
@@ -1564,14 +1531,14 @@
       "end": null
     },
     {
-      "id": "72ccfd2611cdd712",
+      "id": "6ffa29d46fcd43eb",
       "date": "2027-01-16",
-      "title": "Poetry Slam — Moderiert von Ko Bylanzky Große Worte auf der großen Bühne",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5742",
-      "details": "",
+      "title": "SIGRID AFTRET’S JET TRIO – SIGRID AFTRET – TOM BOIZOT – LOUP GODFROY (NOR/FR) – Jazz",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/sigrid-aftrets-jet-trio-sigrid-aftret-tom-boizot-loup-godfroy-nor-fr-jazz/",
+      "details": "Sigrid Aftret - Kompositionen, Tenorsaxophon, Flöte und Elektronik Tom Boizot - Kontrabass Loup Godfroy - Schlagzeug und Volca (Synthesizer) Das JET TRIO ist eine französisch-norwegische Jazzband um die Saxophonistin …",
       "end": null
     },
     {
@@ -1586,17 +1553,6 @@
       "end": null
     },
     {
-      "id": "10729a2f6a2b292a",
-      "date": "2027-01-17",
-      "title": "Timm Sigg Die formelhafte Welt des Mathé-Profs",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "19:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5668",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "df3cb4cbb990e9a6",
       "date": "2027-01-19",
       "title": "Soirée: Together in Motion",
@@ -1604,17 +1560,6 @@
       "genre": "Bühne",
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/soiree-together-in-motion",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f3a5efe3d797309e",
-      "date": "2027-01-20",
-      "title": "Bananafishbones BFB Jubelee 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5764",
       "details": "",
       "end": null
     },
@@ -1641,17 +1586,6 @@
       "end": null
     },
     {
-      "id": "809708e90c2c7052",
-      "date": "2027-01-21",
-      "title": "Comedy Flex Die Stand Up Comedy Show",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5715",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "c8a609da6e17cb0c",
       "date": "2027-01-21",
       "title": "Così fan tutte",
@@ -1659,17 +1593,6 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/cosi-fan-tutte",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "8b436e48f613c476",
-      "date": "2027-01-22",
-      "title": "Helmfried von Lüttichau Weil’s raus muss - Das zweite Programm",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5585",
       "details": "",
       "end": null
     },
@@ -1729,17 +1652,6 @@
       "end": null
     },
     {
-      "id": "0173d5577481f7a4",
-      "date": "2027-01-23",
-      "title": "HEAVEN IN HELL 80's Rock Live - 15th Anniversary Tour 2026",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5760",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "95038d31c3c62f9b",
       "date": "2027-01-24",
       "title": "Matinée: Eugen Onegin",
@@ -1762,17 +1674,6 @@
       "end": null
     },
     {
-      "id": "964fa233a48accf1",
-      "date": "2027-01-25",
-      "title": "Open Stage — Moderation: Ariane Müller Die Überraschungsshow",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5747",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "4e46ee6fd15df1a1",
       "date": "2027-01-27",
       "title": "Theaterfreunde im Gespräch",
@@ -1781,6 +1682,17 @@
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/theaterfreunde-im-gespraech-2627",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "4ea8d76c139fd3fe",
+      "date": "2027-01-28",
+      "title": "WOLFGANG SCHORLAU liest aus „Das kalte Werk“",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.club-manufaktur.de/event/wolfgang-schorlau-liest-aus-das-kalte-werk/",
+      "details": "Wolfgang Schorlaus neuer Roman handelt von der Frage, was für uns alle auf dem Spiel steht, von den Schatten der Vergangenheit und von den brutalen Arbeitsbedingungen der Zukunft – oder ist es längst die Gegenwart?",
       "end": null
     },
     {
@@ -1817,17 +1729,6 @@
       "end": null
     },
     {
-      "id": "465cf1ce90def709",
-      "date": "2027-01-29",
-      "title": "TBS — Support: THE NARRATOR - AUSVERKAUFT DIE LUSTIGE SPASSTOUR 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5527",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "7d68ae7f504630a7",
       "date": "2027-01-30",
       "title": "Workshop: Eugen Onegin",
@@ -1850,17 +1751,6 @@
       "end": null
     },
     {
-      "id": "ccc38618078f151e",
-      "date": "2027-01-30",
-      "title": "Physik-Event Die einzige Physikshow in 4D",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "19:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5586",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "9085e0fd0d7eb4e5",
       "date": "2027-01-30",
       "title": "Together in Motion",
@@ -1868,17 +1758,6 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/together-in-motion-tanz",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c290748e1c6b5836",
-      "date": "2027-01-31",
-      "title": "Physik-Event Die einzige Physikshow in 4D",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "14:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=1&j=2027&vid=5587",
       "details": "",
       "end": null
     },
@@ -1905,17 +1784,6 @@
       "end": null
     },
     {
-      "id": "8ebc0483175105b2",
-      "date": "2027-02-01",
-      "title": "ROXY singt! Aus voller Kehle für die Seele",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5735",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "4d9c071533a433b8",
       "date": "2027-02-02",
       "title": "Schwördienstag",
@@ -1934,17 +1802,6 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/die-ehebrecherinnen",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "ec928a079c942634",
-      "date": "2027-02-03",
-      "title": "NORÐIR Infinity: Live Electro Rock mit Visuals",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5790",
       "details": "",
       "end": null
     },
@@ -2004,14 +1861,14 @@
       "end": null
     },
     {
-      "id": "7e904a1590b5cca4",
+      "id": "29aa2fbdfa73e939",
       "date": "2027-02-05",
-      "title": "triosence Stories Of Life",
-      "place": "ROXY Ulm",
+      "title": "GET WELL SOON (D)",
+      "place": "Club Manufaktur",
       "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5703",
-      "details": "",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/get-well-soon-d-2/",
+      "details": "Auf seinem zweiten Album im Jahr 2026 unternimmt Konstantin Gropper aka. Get Well Soon den Versuch, KI in den künstlerischen Schaffensprozess zu integrieren, statt sie nur pauschal zu verteufeln.",
       "end": null
     },
     {
@@ -2037,17 +1894,6 @@
       "end": null
     },
     {
-      "id": "90b15f921d20a3e0",
-      "date": "2027-02-06",
-      "title": "Jonas Greiner Auf Augenhöhe",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5716",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "8a8a784af9eec193",
       "date": "2027-02-06",
       "title": "Lemony Rug",
@@ -2059,14 +1905,14 @@
       "end": null
     },
     {
-      "id": "119bab6baad79123",
+      "id": "853c301fd1ec7a42",
       "date": "2027-02-06",
-      "title": "Poetry Slam — Moderiert von Ko Bylanzky Große Worte auf der großen Bühne",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5743",
-      "details": "",
+      "title": "MOTHER’S CAKE (A) – Support: Yeast Machine (D)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/mothers-cake-a-support-yeast-machine-d/",
+      "details": "Es gibt Bands, die verwalten ihr Erbe. Und dann gibt es Mother’s Cake. Für diese Band ist Stillstand kein Zustand, sondern ein künstlerischer Verrat.",
       "end": null
     },
     {
@@ -2092,17 +1938,6 @@
       "end": null
     },
     {
-      "id": "51332ed91a94ec1f",
-      "date": "2027-02-08",
-      "title": "Rosenmontagsball der AIDS-Hilfe Krawall am Kiez!",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5751",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "158d13747a810aa9",
       "date": "2027-02-09",
       "title": "Stehaufmädchen",
@@ -2114,39 +1949,6 @@
       "end": null
     },
     {
-      "id": "5bb5f40f842d2884",
-      "date": "2027-02-09",
-      "title": "Ringlstetter & Band — AUSVERKAUFT Bellavista Tour 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5707",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "035710ff35688742",
-      "date": "2027-02-10",
-      "title": "Ringlstetter & Band — AUSVERKAUFT Bellavista Tour 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5436",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "5564d8153bda1a82",
-      "date": "2027-02-10",
-      "title": "Tanzworkshop mit Nina Plantefève-Castryck",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5771",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "845e7c52602c9598",
       "date": "2027-02-11",
       "title": "Together in Motion",
@@ -2154,17 +1956,6 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/together-in-motion-tanz",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "137ded16d162966b",
-      "date": "2027-02-12",
-      "title": "Open Rehearsal mit Nina Plantefève-Castryck",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "18:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5772",
       "details": "",
       "end": null
     },
@@ -2235,17 +2026,6 @@
       "end": null
     },
     {
-      "id": "670524030dd4e84e",
-      "date": "2027-02-13",
-      "title": "The Magic Mumble Jumble Come Together Tour 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5557",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "10efd7aab9cf9e4a",
       "date": "2027-02-14",
       "title": "Eugen Onegin",
@@ -2290,17 +2070,6 @@
       "end": null
     },
     {
-      "id": "a6f4f277b9543474",
-      "date": "2027-02-17",
-      "title": "Rosalie Cunningham Breaking The Fourth’ Tour",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5741",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "b4a5900b3104a861",
       "date": "2027-02-18",
       "title": "Eugen Onegin",
@@ -2308,17 +2077,6 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/eugen-onegin",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c43fb6a05c48a681",
-      "date": "2027-02-18",
-      "title": "KYTES Indie Rave Tour 2027",
-      "place": "ROXY Ulm",
-      "genre": "Club",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5451",
       "details": "",
       "end": null
     },
@@ -2345,25 +2103,14 @@
       "end": null
     },
     {
-      "id": "7dcb68852a3e39a0",
+      "id": "c41886d51631e022",
       "date": "2027-02-19",
-      "title": "Nikita Miller Natural Born Miller",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5584",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "e083f4cc515accf5",
-      "date": "2027-02-20",
-      "title": "GenYXb",
-      "place": "Stellwerk Schelklingen",
+      "title": "JOAN AS POLICE WOMAN (USA) – 20 Years of Real Life Tour",
+      "place": "Club Manufaktur",
       "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.stellwerk-schelklingen.com/",
-      "details": "",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/joan-as-police-woman-usa-2/",
+      "details": "New York Citys beste Musikerin feiert das 20-jährige Jubiläum ihres beeindruckenden Debütalbums „Real Life“ aus dem Jahr 2006 mit exklusiven Trio-Konzerten.",
       "end": null
     },
     {
@@ -2389,17 +2136,6 @@
       "end": null
     },
     {
-      "id": "988b03db0dc21a86",
-      "date": "2027-02-20",
-      "title": "The Rasmus — WOLFRAM (Opener) + ATLAS (Support) Weirdo Tour",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5655",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "ba33f936d31d8bc9",
       "date": "2027-02-21",
       "title": "4. Kammerkonzert 2027",
@@ -2411,47 +2147,25 @@
       "end": null
     },
     {
-      "id": "071c9ebfd3506e18",
-      "date": "2027-02-22",
-      "title": "DAS LUMPENPACK — wenige Tickets übrig! Bevor der Mut dich verlässt - Tour",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5723",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "ad2e689629616988",
-      "date": "2027-02-25",
-      "title": "DRUNKEN MASTERS Die Demontage geht immer noch weiter",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5680",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "735314d262ed5217",
-      "date": "2027-02-26",
-      "title": "Caveman Du sammeln - ich jagen!",
-      "place": "ROXY Ulm",
+      "id": "47712b804a9f6a20",
+      "date": "2027-02-21",
+      "title": "Magic – die (fast) fantastischen Fünf",
+      "place": "Theater Ulm",
       "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5759",
+      "time": "15:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/magic-die-fast-fantastischen-fuenf",
       "details": "",
       "end": null
     },
     {
-      "id": "2fdc992532b05bbc",
-      "date": "2027-02-26",
-      "title": "Das neue Normal ist queerfeindlich CSDs in Deutschland 2026 – Zwischen Angriff und Selbstbestimmung",
-      "place": "ROXY Ulm",
-      "genre": "Literatur",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5793",
-      "details": "",
+      "id": "7f7e009992260bb7",
+      "date": "2027-02-25",
+      "title": "THE KLITTENS (NL)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/the-klittens-nl/",
+      "details": "The Klittens sind eine fünfköpfige all female Band, die ihre Liebe zur Popmusik mit düsteren Klängen und einer Punk-Attitüde verbindet.",
       "end": null
     },
     {
@@ -2466,28 +2180,6 @@
       "end": null
     },
     {
-      "id": "313b536849a4b32d",
-      "date": "2027-02-27",
-      "title": "Mirja Boes & die HonkeyDonkeys carpfe diem!",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5659",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "fcb6d2c6ba63c493",
-      "date": "2027-02-28",
-      "title": "Christian Schulte-Loh Import Export",
-      "place": "ROXY Ulm",
-      "genre": "Bühne",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5358",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "77901f4d7cf97c43",
       "date": "2027-03-12",
       "title": "NEØV",
@@ -2496,6 +2188,50 @@
       "time": "20:00",
       "url": "https://dasgold.org/konzert/neov/",
       "details": "12.03.2027 | 20h | Finnland",
+      "end": null
+    },
+    {
+      "id": "45c8b2e08e279464",
+      "date": "2027-03-13",
+      "title": "DE STAAT (NL)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/de-staat-nl/",
+      "details": "De Staat hat sich einen Ruf als eine der innovativsten und mutigsten Live-Bands Europas erarbeitet. Die Band hat immer wieder die Grenzen dessen verschoben, was eine Rockband sein kann.",
+      "end": null
+    },
+    {
+      "id": "04f93e8da531cea2",
+      "date": "2027-03-19",
+      "title": "BIRD CALLS (D/FR/NOR) – Matthias Müller – Laure Boer – Paal Nilssen-Love – Jazz",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/bird-calls-d-fr-nor-matthias-mueller-laure-boer-paal-nilssen-love-jazz/",
+      "details": "Matthias Müller – Posaune Laure Boer – Dan Bau (vietnamesisches Monochord), Elektronik Paal Nilssen-Love – Schlagzeug, Gongs, Percussion Mit dem für seine außergewöhnlichen Spieltechniken bekannten Berliner Posaunist …",
+      "end": null
+    },
+    {
+      "id": "e0b19d1f170d88de",
+      "date": "2027-03-20",
+      "title": "DIE STERNE (D)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/die-sterne-d-3/",
+      "details": "Das neue Album „Wenn es Liebe ist“ von Die Sterne versammelt vertraute Indiepop-Momente im typischen Sterne-Sound, aber auch unerwartete Neuerfindungen.",
+      "end": null
+    },
+    {
+      "id": "4daa3797c40987f9",
+      "date": "2027-03-25",
+      "title": "DESPERATE JOURNALIST (UK)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/desperate-journalist-uk/",
+      "details": "Desperate Journalist haben sich mit ihrer unverwechselbaren Mischung aus Post-Punk und modernem Indie-Rock inzwischen eine treue Fangemeinde aufgebaut.",
       "end": null
     },
     {
@@ -2518,6 +2254,17 @@
       "time": "20:30",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/coldheart-rock-classics-live-27-03-2027/",
       "details": "COLDHEART nimmt euch mit auf eine Zeitreise durch die goldene Ära des Rock.",
+      "end": null
+    },
+    {
+      "id": "80840c86141a2f23",
+      "date": "2027-04-02",
+      "title": "FIONN REGAN (IRL)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/fionn-regan-irl/",
+      "details": "Fionn Regan gehört zu den eigenständigsten Singer-Songwritern der irischen Musikszene. Seit seinem 2006 erschienenen Debüt „The End of History“, das für den Mercury Prize nominiert wurde, entwickelt er eine Musik, die …",
       "end": null
     },
     {
@@ -2565,6 +2312,28 @@
       "end": null
     },
     {
+      "id": "57cbe720cb54f0f6",
+      "date": "2027-04-10",
+      "title": "THE SLOW SHOW (UK)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/the-slow-show-uk/",
+      "details": "Die britische Band The Slow Show schlägt ein neues Kapitel auf: Mit „Call It All“ kündigt die Band ihr mittlerweile sechstes Studioalbum an. Gleichzeitig zeigt sie sich musikalisch so vielseitig und mutig wie nie zuvor.",
+      "end": null
+    },
+    {
+      "id": "07e615552667dbee",
+      "date": "2027-04-15",
+      "title": "GISBERT ZU KNYPHAUSEN (D)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/gisbert-zu-knyphausen-d-3/",
+      "details": "„Lieder von dem was da ist und dem was nicht da ist“, das neue Album von Gisbert zu Knyphausen, beginnt auf wunderschöne Weise trügerisch: in einem perfekten Moment, in den gerade in ihrer Abwesenheit dann doch wieder …",
+      "end": null
+    },
+    {
       "id": "6ded1e4194ed363b",
       "date": "2027-04-17",
       "title": "Wild Gunman",
@@ -2576,6 +2345,28 @@
       "end": null
     },
     {
+      "id": "066d2987fea340d8",
+      "date": "2027-04-17",
+      "title": "DAMIEN JURADO & ALELA DIANE (USA)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/damien-jurado-alela-diane-usa/",
+      "details": "Damien Jurado und Alela Diane zählen seit vielen Jahren zu den prägenden Stimmen der unabhängigen Folk-Szene im pazifischen Nordwesten der USA.",
+      "end": null
+    },
+    {
+      "id": "434263706c6ac8ad",
+      "date": "2027-04-23",
+      "title": "NICHTSEATTLE (D) – Große Liebe Tour 2027",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/nichtseattle-d/",
+      "details": "Sie ist eine der außergewöhnlichsten Songschreiberinnen unserer Zeit und spätestens seit ihrem im April 2024 erschienen Doppelalbum „HAUS“ nicht mehr aus der Kulturlandschaft wegzudenken: Katharina Kollmann aka …",
+      "end": null
+    },
+    {
       "id": "239d7626a9d102b7",
       "date": "2027-04-24",
       "title": "Don't Eat Cats",
@@ -2584,6 +2375,28 @@
       "time": "",
       "url": "https://www.stellwerk-schelklingen.com/",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "ad1f867491cdab1d",
+      "date": "2027-04-24",
+      "title": "MOTORPSYCHO (NOR)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/motorpsycho-nor-3/",
+      "details": "Meine Damen und Herren – macht euch bereit für die Show! Im März und April nächsten Jahres ist es wieder so weit: Wir schminken uns die Gesichter, polieren unsere Schuhe und gehen erneut auf Tour!",
+      "end": null
+    },
+    {
+      "id": "d061cf88124899c8",
+      "date": "2027-04-30",
+      "title": "MOOP MAMA (D) – Musik mit Maschine Tour 2027",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/moop-mama-d-musik-mit-maschine-tour-2027/",
+      "details": "Hey, wir sind Moop Mama. Die Band, die Mutter des „Urban Brass“. Ihr kennt uns von Anfang an? Vergesst alles! Ihr seid ganz neu dazugekommen? Vergesst alles! Ihr habt keine Ahnung? Seid gespannt... Wir gehen auf Tour.",
       "end": null
     },
     {
@@ -2631,6 +2444,28 @@
       "end": null
     },
     {
+      "id": "10c53c05f45f6664",
+      "date": "2027-05-21",
+      "title": "THE OUTSKIRTS + MARTA WARELIS – Dave Rempis, Ingebrigt Håker-Flaten, Frank Rosaly, Marta Warelis (USA/NOR/PL) – Jazz",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/the-outskirts-marta-warelis-dave-rempis-ingebrigt-haker-flaten-frank-rosaly-marta-warelis-usa-nor-pl-jazz/",
+      "details": "Dave Rempis – Saxophone Ingebrigt Håker-Flaten – Kontrabass Frank Rosaly – Schlagzeug Marta Warelis - Klavier The Outskirts ist mehr als eine Band: Sie sind eine Gemeinschaft von Gleichgesinnten, die über Jahrzehnte …",
+      "end": null
+    },
+    {
+      "id": "c8f789a1e4d0954b",
+      "date": "2027-05-28",
+      "title": "HYPOMANIAC (ARG/PT/F) – CAMILA NEBBIA – GONÇALO ALMEIDA – SYLVAIN DARRIFOURCQ – Jazz",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/hypomaniac-arg-pt-f/",
+      "details": "Camila Nebbia – Tenorsaxophon Gonçalo Almeida – Kontrabass Sylvain Darrifourcq – Schlagzeug Wenn drei einzigartige Stimmen im unberechenbaren Terrain des Free Jazz aufeinandertreffen, lösen sich Grenzen auf und rohe …",
+      "end": null
+    },
+    {
       "id": "b3e5ce0dde0d38e4",
       "date": "2027-06-05",
       "title": "Gentle Minds",
@@ -2651,6 +2486,39 @@
       "url": "https://bonanzbar.jimdofree.com/",
       "details": "",
       "end": null
+    },
+    {
+      "id": "7802a18bcb8e6347",
+      "date": "2027-06-19",
+      "title": "DAN MANGAN (CAN)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/dan-mangan-can-2/",
+      "details": "Dan Mangan ist ein vielfach ausgezeichneter Musiker und Songwriter, der bereits zweimal mit dem JUNO Award geehrt und dreimal für den renommierten Polaris Music Prize nominiert wurde.",
+      "end": null
+    },
+    {
+      "id": "c62bcb88f9594b5f",
+      "date": "2027-10-16",
+      "title": "DEKKER (USA)",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.club-manufaktur.de/event/dekker-usa-2/",
+      "details": "Dekker ist das Soloprojekt des amerikanischen Songwriters Brookln Dekker, der heute im britischen Nottingham lebt.",
+      "end": null
+    },
+    {
+      "id": "92ec8b92c716b59d",
+      "date": "2027-12-04",
+      "title": "CLAUDIA PICHLER – Kopfnuss und Konterbier – Kabarett aus Bayern",
+      "place": "Club Manufaktur",
+      "genre": "Bühne",
+      "time": "20:00",
+      "url": "https://www.club-manufaktur.de/event/claudia-pichler-kopfnuss-und-konterbier-kabarett-aus-bayern/",
+      "details": "Claudia Pichler ist ein Unikum: Die Münchnerin wirkt auf den ersten Blick so sanft und charmant wie ein Frühlingsmorgen, seziert in feiner Sprache mit bairischem Einschlag allzu menschliche Abgründe und beherrscht dabei …",
+      "end": null
     }
   ],
   "sources": [
@@ -2665,7 +2533,7 @@
       "name": "Stellwerk Schelklingen",
       "url": "https://www.stellwerk-schelklingen.com/",
       "state": "ok",
-      "count": 13,
+      "count": 12,
       "note": ""
     },
     {
@@ -2678,16 +2546,16 @@
     {
       "name": "ROXY Ulm",
       "url": "https://www.roxy.ulm.de/programm/programm.php",
-      "state": "ok",
-      "count": 50,
-      "note": ""
+      "state": "needs_parser",
+      "count": 0,
+      "note": "Seite erreichbar, aber keine zuverlässig erkannten zukünftigen Termine"
     },
     {
       "name": "Club Manufaktur",
       "url": "https://www.club-manufaktur.de/kategorie/alle-events/",
-      "state": "error",
-      "count": 0,
-      "note": "503 Server Error: Service Unavailable for url: https://www.club-manufaktur.de/kategorie/alle-events/"
+      "state": "ok",
+      "count": 30,
+      "note": ""
     },
     {
       "name": "Birkenried",
@@ -2826,7 +2694,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 34,
+      "count": 44,
       "note": ""
     },
     {
