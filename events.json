@@ -1,259 +1,6 @@
 {
-  "generatedAt": "2026-12-10T20:58:43.825067+00:00",
+  "generatedAt": "2026-12-11T22:03:24.466796+00:00",
   "events": [
-    {
-      "id": "c3139e518d166463",
-      "date": "2026-12-09",
-      "title": "Weihnachtskonzert Schubart-Gymnasium Ulm",
-      "place": "Pauluskirche",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.pauluskirche-ulm.de/termine/weihnachtskonzert-schubart-gymnasium-ulm.html",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "6584424c6d979eed",
-      "date": "2026-12-10",
-      "title": "Licht unter die Haut",
-      "place": "Villa Rot",
-      "genre": "Kunst",
-      "time": "",
-      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
-      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
-      "end": "2027-02-07"
-    },
-    {
-      "id": "7b8358213b1aedc1",
-      "date": "2026-12-10",
-      "title": "Das Grüffelokind",
-      "place": "Altes Theater Ulm",
-      "genre": "Konzerte",
-      "time": "09:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "993a021a6ad1fd0a",
-      "date": "2026-12-10",
-      "title": "GRÜN kann ab und zu auch sehr skurril sein",
-      "place": "MSZU - Müller Schießzentrum Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "69a41eb77c8c1cb0",
-      "date": "2026-12-10",
-      "title": "Konrad oder das Kind aus der Konservenbüchse von Christine Nöstlinger",
-      "place": "Lindenhalle Ehingen(Donau)",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c7594975f8d49fa7",
-      "date": "2026-12-10",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1e28c082a7ecdac3",
-      "date": "2026-12-10",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "2c300f1ff6b1bace",
-      "date": "2026-12-10",
-      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a38bf36d4b988b1f",
-      "date": "2026-12-10",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "e59b408a80f914c0",
-      "date": "2026-12-10",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1a11debe1b5ca084",
-      "date": "2026-12-10",
-      "title": "Stadtgeschichtliche Dauerausstellung",
-      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "b00e3bf92923d65c",
-      "date": "2026-12-10",
-      "title": "\"Wunschzettel 5.0\" XMAS-Show",
-      "place": "VW ART Gallery",
-      "genre": "Konzerte",
-      "time": "12:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "39b24faa7d196b67",
-      "date": "2026-12-10",
-      "title": "P12 im Advent",
-      "place": "Ulmer Münster",
-      "genre": "Konzerte",
-      "time": "12:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "87174a31f53a25a2",
-      "date": "2026-12-10",
-      "title": "ARTvent",
-      "place": "Galerie Tobias Schrade",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "5f2460b00811389e",
-      "date": "2026-12-10",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "75bf9052a13492d4",
-      "date": "2026-12-10",
-      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
-      "place": "Kunstverein Ulm",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f5ecf2d19e9df0f9",
-      "date": "2026-12-10",
-      "title": "WIR MACHEN ULM",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "cbb718742b0abadc",
-      "date": "2026-12-10",
-      "title": "heimaT",
-      "place": "PUTTE - Projektraum für aktuelle Kunst in Neu-Ulm",
-      "genre": "Konzerte",
-      "time": "16:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "6e9274b6bf9fc285",
-      "date": "2026-12-10",
-      "title": "Die Jurte auf dem Weihnachtsmarkt",
-      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "9e2d1a57e5b7f72b",
-      "date": "2026-12-10",
-      "title": "Märchenjurte Mittelalterlicher Weihnachtsmarkt Neu-Ulm",
-      "place": "Märchenjurte - Neu-Ulmer Weihnachtsmarkt",
-      "genre": "Konzerte",
-      "time": "16:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "3239b0d1337c3b32",
-      "date": "2026-12-10",
-      "title": "Öffentliche Führung im Museum \"Die Einsteins\"",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "17:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "195a67be47658272",
-      "date": "2026-12-10",
-      "title": "Erzählkunst live! Geschichten von klirrender Kälte und wohliger Wärme",
-      "place": "EinsteinHaus - Ulmer Volkshochschule",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "3ec2a5a01162a53e",
-      "date": "2026-12-10",
-      "title": "Musischer Tag des Musischen Zentrums der Universität Ulm 2026",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
     {
       "id": "f7da8479d3993e51",
       "date": "2026-12-10",
@@ -266,48 +13,15 @@
       "end": null
     },
     {
-      "id": "f789532718fb9dcf",
-      "date": "2026-12-10",
-      "title": "AVATAR",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7a2c8edfc33652e3",
-      "date": "2026-12-10",
-      "title": "Dr. Leon Windscheid",
-      "place": "ratiopharm arena",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "28cd04ac2f779140",
-      "date": "2026-12-10",
-      "title": "Wenn nicht wer du!",
-      "place": "Kunstverein Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "db124bb12950152e",
-      "date": "2026-12-10",
-      "title": "STUDY FEVER: Spätvorlesung",
-      "place": "Hinteres Kreuz",
-      "genre": "Literatur",
-      "time": "21:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
+      "id": "7387b66689a1ed4d",
+      "date": "2026-12-11",
+      "title": "Licht unter die Haut",
+      "place": "Villa Rot",
+      "genre": "Kunst",
+      "time": "",
+      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
+      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
+      "end": "2027-02-07"
     },
     {
       "id": "a2e2e35db26eb876",
@@ -706,17 +420,6 @@
       "end": null
     },
     {
-      "id": "1b55f50c922a7dda",
-      "date": "2026-12-11",
-      "title": "Friday, I'm in Love",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "22:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/friday-i-m-in-love-26-27",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "282edb7ffc39b693",
       "date": "2026-12-12",
       "title": "BLOOD SUGAR SEX MAGIC",
@@ -772,13 +475,321 @@
       "end": null
     },
     {
+      "id": "3b928f289a33587e",
+      "date": "2026-12-12",
+      "title": "Bhakti Wochenende",
+      "place": "Sri Neem Karoli Baba Mandir",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "fc0f04b895dab43d",
+      "date": "2026-12-12",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7388355eea0a74f2",
+      "date": "2026-12-12",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "86a8fae8c61e2544",
+      "date": "2026-12-12",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9e2e3c14036cf42e",
+      "date": "2026-12-12",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "1fa544310e3b83c6",
+      "date": "2026-12-12",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7c47331f69042d40",
+      "date": "2026-12-12",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c1270d389f781e30",
+      "date": "2026-12-12",
+      "title": "Adventsmusik zum Jahresausklang des Richard-Wagner-Verbands Ulm/Neu-Ulm",
+      "place": "EinsteinHaus - Ulmer Volkshochschule",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "e92fc12968b9ca16",
+      "date": "2026-12-12",
+      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "62645b4bf1fcc319",
+      "date": "2026-12-12",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "a240f525e5aa6d61",
+      "date": "2026-12-12",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "06451914058d48d0",
+      "date": "2026-12-12",
+      "title": "Stadtgeschichtliche Dauerausstellung",
+      "place": "Haus der Stadtgeschichte / Stadtarchiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7725d61f83d27cbd",
+      "date": "2026-12-12",
+      "title": "Ulrike v. Quast - Paula Schmidt: \"ATEM\"",
+      "place": "Galerie im Kornhauskeller",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "659182938879ca53",
+      "date": "2026-12-12",
+      "title": "P12 im Advent",
+      "place": "Ulmer Münster",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "1c9ad9f092a8f93d",
+      "date": "2026-12-12",
+      "title": "ARTvent",
+      "place": "Galerie Tobias Schrade",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "15e323b6eebbcec8",
+      "date": "2026-12-12",
+      "title": "Projektchor mit Siyou",
+      "place": "Haus der Begegnung",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "57b4bb063a9afca2",
+      "date": "2026-12-12",
+      "title": "karst",
+      "place": "PUTTE - Projektraum für aktuelle Kunst in Neu-Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cc5f024e8b281bb2",
+      "date": "2026-12-12",
+      "title": "KRIPPENKURENDE",
+      "place": "Ulmer Münster",
+      "genre": "Konzerte",
+      "time": "16:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ec728c318e4827f3",
+      "date": "2026-12-12",
+      "title": "Weihnachtsliederkonzert zum Mitsingen",
+      "place": "Petruskirche",
+      "genre": "Konzerte",
+      "time": "16:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "85c0d47b1709bb71",
+      "date": "2026-12-12",
+      "title": "Die Jurte auf dem Weihnachtsmarkt",
+      "place": "Jurte auf dem Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "16:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b3aef4f3393e80b3",
+      "date": "2026-12-12",
+      "title": "Märchenjurte Mittelalterlicher Weihnachtsmarkt Neu-Ulm",
+      "place": "Märchenjurte - Neu-Ulmer Weihnachtsmarkt",
+      "genre": "Konzerte",
+      "time": "16:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "085deff82210945d",
+      "date": "2026-12-12",
+      "title": "KRIPPENKURRENDE",
+      "place": "Ulmer Münster",
+      "genre": "Konzerte",
+      "time": "17:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "321cf3e9c78edde5",
+      "date": "2026-12-12",
+      "title": "Mariuzz - Westernhagen",
+      "place": "Fuggerhalle Weißenhorn",
+      "genre": "Konzerte",
+      "time": "18:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c84bd1f1fd5d241c",
+      "date": "2026-12-12",
+      "title": "Aegis Büchernacht",
+      "place": "Aegis Buchhandlung und Verlag",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "9ac56f7c7fa263cd",
       "date": "2026-12-12",
       "title": "Ball im Savoy",
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "19:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/ball-im-savoy",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b53d1333972469a6",
+      "date": "2026-12-12",
+      "title": "Einsteins Musik - Licht",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c53184bcd0b6094b",
+      "date": "2026-12-12",
+      "title": "Eisdisco - Der coolste Samstagabend!",
+      "place": "Eissportanlage des Donaubad",
+      "genre": "Club",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "870ce32b10291690",
+      "date": "2026-12-12",
+      "title": "Volksmusik zum dritten Advent",
+      "place": "Lindenhalle Ehingen(Donau)",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "a4a91a2f7a083b14",
+      "date": "2026-12-12",
+      "title": "Weiber 2.0",
+      "place": "Theater Neu-Ulm",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -789,7 +800,29 @@
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "19:30",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/die-schoenste-version",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f67889babc55d012",
+      "date": "2026-12-12",
+      "title": "Caligula",
+      "place": "theaterWerkstatt Ulm e.V.",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3745d283180c94cf",
+      "date": "2026-12-12",
+      "title": "Ernst & Heinrich",
+      "place": "Zum fröhlichen Nix - Kleinkunst-Cafe",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -805,6 +838,17 @@
       "end": null
     },
     {
+      "id": "5460c9ede846e0a2",
+      "date": "2026-12-12",
+      "title": "Poetry Slam",
+      "place": "ROXY Ulm",
+      "genre": "Bühne",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "51660fc2de3169bd",
       "date": "2026-12-12",
       "title": "Poetry Slam — Moderiert von Ko Bylanzky Große Worte auf der großen Bühne",
@@ -816,6 +860,28 @@
       "end": null
     },
     {
+      "id": "034b5839f58d3fb3",
+      "date": "2026-12-12",
+      "title": "Regen. Eine Liebeserklärung",
+      "place": "Theaterei Herrlingen",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f0dbdb52dd089338",
+      "date": "2026-12-12",
+      "title": "Showbuddies",
+      "place": "ROXY Ulm",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "780740afe7be64d2",
       "date": "2026-12-12",
       "title": "Showbuddies — fast ausverkauft! Weihnachts-Special",
@@ -823,6 +889,28 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5713",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "eab7dfde4988e516",
+      "date": "2026-12-12",
+      "title": "Goosebumps",
+      "place": "Studentencafé",
+      "genre": "Konzerte",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "e2b26127714e173d",
+      "date": "2026-12-12",
+      "title": "STADT.CLUB.KULTUR.",
+      "place": "Cocomo Club Ulm",
+      "genre": "Konzerte",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -2730,6 +2818,39 @@
       "end": null
     },
     {
+      "id": "863c69325d60201e",
+      "date": "2027-02-23",
+      "title": "Soirée: Jeeps",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/soiree-jeeps",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "e27c49962e23ae94",
+      "date": "2027-02-23",
+      "title": "Kenn ich nicht. Geh ich hin!",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:30",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/kenn-ich-nicht-geh-ich-hin",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "fc4be43841af5efc",
+      "date": "2027-02-24",
+      "title": "Together in Motion",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:30",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/together-in-motion-tanz",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "ad2e689629616988",
       "date": "2027-02-25",
       "title": "DRUNKEN MASTERS Die Demontage geht immer noch weiter",
@@ -3220,7 +3341,7 @@
       "name": "Pauluskirche",
       "url": "https://www.pauluskirche-ulm.de/kirchen-musik.html",
       "state": "ok",
-      "count": 7,
+      "count": 6,
       "note": ""
     },
     {
@@ -3332,7 +3453,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 57,
+      "count": 71,
       "note": ""
     },
     {
