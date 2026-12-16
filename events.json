@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:19:15.044159+00:00",
+  "generatedAt": "2026-12-16T16:03:57.187678+00:00",
   "events": [
     {
       "id": "2dcc8dbe330cc8e0",
@@ -607,17 +607,6 @@
       "end": null
     },
     {
-      "id": "e24a0c2b862f985c",
-      "date": "2026-12-19",
-      "title": "JESUS GEORGE",
-      "place": "Bonanzbar",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://bonanzbar.jimdofree.com/",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "da161e7002cf6cca",
       "date": "2026-12-19",
       "title": "Schüttel dein Speck Mit Deejot Roterfreibeuter und Select.A.Tom",
@@ -637,6 +626,17 @@
       "time": "",
       "url": "https://dasgold.org/konzert/zoro-myron/",
       "details": "19.12.2026 | Freiburg",
+      "end": null
+    },
+    {
+      "id": "d83e915a2d1597ce",
+      "date": "2026-12-19",
+      "title": "| DOORS 19:00",
+      "place": "Bonanzbar",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://bonanzbar.jimdofree.com/",
+      "details": "",
       "end": null
     },
     {
@@ -1465,6 +1465,17 @@
       "end": null
     },
     {
+      "id": "e4aa8c7fb7144268",
+      "date": "2027-01-22",
+      "title": "Beats & Bühne",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "16:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/beats-buehne",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "8b436e48f613c476",
       "date": "2027-01-22",
       "title": "Helmfried von Lüttichau Weil’s raus muss - Das zweite Programm",
@@ -1736,6 +1747,17 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/schwoerdienstag",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "08c57a928e4f7d87",
+      "date": "2027-02-02",
+      "title": "Stehaufmädchen",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:30",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/stehaufmaedchen",
       "details": "",
       "end": null
     },
@@ -2499,17 +2521,6 @@
       "end": null
     },
     {
-      "id": "482ccd361506e0d2",
-      "date": "2027-03-05",
-      "title": "Jeeps",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "19:30",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/jeeps",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "77901f4d7cf97c43",
       "date": "2027-03-12",
       "title": "NEØV",
@@ -2818,17 +2829,6 @@
       "end": null
     },
     {
-      "id": "ab8d240e265d508b",
-      "date": "2027-06-05",
-      "title": "| DOORS 14:00",
-      "place": "Bonanzbar",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://bonanzbar.jimdofree.com/",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "7802a18bcb8e6347",
       "date": "2027-06-19",
       "title": "DAN MANGAN (CAN)",
@@ -2881,7 +2881,7 @@
       "name": "Bonanzbar",
       "url": "https://bonanzbar.jimdofree.com/",
       "state": "ok",
-      "count": 2,
+      "count": 1,
       "note": ""
     },
     {
