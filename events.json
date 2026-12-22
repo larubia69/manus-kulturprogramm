@@ -1,20 +1,9 @@
 {
-  "generatedAt": "2026-12-21T13:07:40.739572+00:00",
+  "generatedAt": "2026-12-22T12:47:04.856882+00:00",
   "events": [
     {
-      "id": "b1d4b0e1b19bb086",
-      "date": "2026-12-20",
-      "title": "Weihnachtsoratorium Bach und Saint-Saens, Münsterkantorei Ulm",
-      "place": "Pauluskirche",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.pauluskirche-ulm.de/termine/weihnachtsoratorium-bach-und-saint-saens-muensterkantorei-ulm.html",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "190adcd40fc05bc9",
-      "date": "2026-12-21",
+      "id": "31bf8f0c7cb97383",
+      "date": "2026-12-22",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -22,61 +11,6 @@
       "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
       "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
       "end": "2027-02-07"
-    },
-    {
-      "id": "2f7577c2b618e765",
-      "date": "2026-12-21",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "09d32c4ba7d65aea",
-      "date": "2026-12-21",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a6796b50f9582505",
-      "date": "2026-12-21",
-      "title": "Die schönste Version",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "19:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f57525fbed82cfa6",
-      "date": "2026-12-21",
-      "title": "A Christmas Carol",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "e392020eab232db3",
-      "date": "2026-12-21",
-      "title": "FUCKIN' MONDAY: Getränkebörse!",
-      "place": "Hinteres Kreuz",
-      "genre": "Konzerte",
-      "time": "21:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
     },
     {
       "id": "1be78a63df780e90",
@@ -244,13 +178,178 @@
       "end": null
     },
     {
+      "id": "38bebde95800e141",
+      "date": "2026-12-23",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "33899f111c224b15",
+      "date": "2026-12-23",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7eeffe579913e449",
+      "date": "2026-12-23",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "8ab8d0d9d97bed1f",
+      "date": "2026-12-23",
+      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b533913d38d7c119",
+      "date": "2026-12-23",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c1f2b95539eb70a0",
+      "date": "2026-12-23",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ef3277a96b496c16",
+      "date": "2026-12-23",
+      "title": "\"Wunschzettel 5.0\" XMAS-Show",
+      "place": "VW ART Gallery",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cec46f5318cf336a",
+      "date": "2026-12-23",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9316383fb115b8aa",
+      "date": "2026-12-23",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3bd407b6a589a086",
+      "date": "2026-12-23",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "95ff3dde6a7c02fb",
+      "date": "2026-12-23",
+      "title": "ulm stories",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b0a9851b93c167c5",
+      "date": "2026-12-23",
+      "title": "Der Weihnachtshase",
+      "place": "Lindenhalle Ehingen(Donau)",
+      "genre": "Konzerte",
+      "time": "15:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "17cc6136a8d79138",
+      "date": "2026-12-23",
+      "title": "Kalte Schulter, warme Tür — Dias und DJ",
+      "place": "Kunstverein Ulm",
+      "genre": "Club",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cfaa8aa53b2895b6",
+      "date": "2026-12-23",
+      "title": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
+      "place": "Kath. Pfarrheim",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d5a6a3f83f8b95ca",
+      "date": "2026-12-23",
+      "title": "Christmas Night mit Joo Kraus & Freunden",
+      "place": "Pauluskirche Ulm",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "d8d1a79e01159a17",
       "date": "2026-12-23",
       "title": "Così fan tutte",
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "20:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/cosi-fan-tutte",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -266,9 +365,9 @@
       "end": null
     },
     {
-      "id": "a2219285526a9176",
+      "id": "bc5bc6806df1c610",
       "date": "2026-12-24",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
+      "title": "Heute geschlossen",
       "place": "Hemperium Ulm",
       "genre": "Konzerte",
       "time": "",
@@ -277,9 +376,9 @@
       "end": null
     },
     {
-      "id": "05245b8bcdd94b8a",
+      "id": "e4286cd9fabddb92",
       "date": "2026-12-25",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
+      "title": "Heute geschlossen",
       "place": "Hemperium Ulm",
       "genre": "Konzerte",
       "time": "",
@@ -310,6 +409,17 @@
       "end": null
     },
     {
+      "id": "38bbff56deb31aee",
+      "date": "2026-12-26",
+      "title": "CHRISTMAS inna DANCEHALL Reggae, Dancehall, Hip-Hop ab 22 Uhr",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "ef5a52541b19d081",
       "date": "2026-12-26",
       "title": "Siyou Gospel-Project",
@@ -328,17 +438,6 @@
       "genre": "Club",
       "time": "",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/tanzen-bitte-schlager-discofox-26-12-2026/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "35782e5d43b9b65c",
-      "date": "2026-12-26",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
-      "place": "Hemperium Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.hemperium.de/events/",
       "details": "",
       "end": null
     },
@@ -387,6 +486,17 @@
       "end": null
     },
     {
+      "id": "cc53108d0ae38b4d",
+      "date": "2026-12-27",
+      "title": "Heute geschlossen",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "e51aa5fab31a4bf7",
       "date": "2026-12-27",
       "title": "Siyou Gospel-Project",
@@ -394,17 +504,6 @@
       "genre": "Konzerte",
       "time": "",
       "url": "https://www.pauluskirche-ulm.de/termine/siyou-gospel-project-3.html",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "150124aa5a3e4ad5",
-      "date": "2026-12-27",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
-      "place": "Hemperium Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.hemperium.de/events/",
       "details": "",
       "end": null
     },
@@ -420,9 +519,9 @@
       "end": null
     },
     {
-      "id": "8908b13e3ab27952",
+      "id": "ca6b42bf13f9eab4",
       "date": "2026-12-28",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
+      "title": "Heute geschlossen",
       "place": "Hemperium Ulm",
       "genre": "Konzerte",
       "time": "",
@@ -453,6 +552,17 @@
       "end": null
     },
     {
+      "id": "13fb4c6f7b67b8fd",
+      "date": "2026-12-31",
+      "title": "Heute geschlossen",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "82b6f31538820868",
       "date": "2026-12-31",
       "title": "ROXY Silvester Show — Ausverkauft Zweite Show",
@@ -460,17 +570,6 @@
       "genre": "Konzerte",
       "time": "",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5722",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "811dadb562fe3541",
-      "date": "2026-12-31",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
-      "place": "Hemperium Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.hemperium.de/events/",
       "details": "",
       "end": null
     },
@@ -574,13 +673,13 @@
       "end": null
     },
     {
-      "id": "36da18c9240ceb5d",
+      "id": "77577ab61a196618",
       "date": "2027-01-05",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
+      "title": "SCALITO’S BIRSTDAY HEMP’n‘ BASS",
       "place": "Hemperium Ulm",
       "genre": "Konzerte",
       "time": "",
-      "url": "https://www.hemperium.de/events/",
+      "url": "https://www.hemperium.de/event/scalitos-birstday-hempn-bass/",
       "details": "",
       "end": null
     },
@@ -673,6 +772,17 @@
       "end": null
     },
     {
+      "id": "5f0c2fdba6515269",
+      "date": "2027-01-09",
+      "title": "DEUTSCHUNTERRICHT Unterrichtsstoff: Hip Hop & Reggae mit deutschen Texten",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "32d673b212a600a6",
       "date": "2027-01-09",
       "title": "Nachtumzug | Party mit DJ Markus",
@@ -680,17 +790,6 @@
       "genre": "Club",
       "time": "",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/nachtumzug-party-mit-dj-markus-09-01-2027/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "2661b999305abafd",
-      "date": "2027-01-09",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
-      "place": "Hemperium Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.hemperium.de/events/",
       "details": "",
       "end": null
     },
@@ -937,6 +1036,17 @@
       "end": null
     },
     {
+      "id": "36d3088bf97ff137",
+      "date": "2027-01-22",
+      "title": "Ü40 Party 44 & MORE – DIE Party ab Mitte 30 mit DJ OLI E.",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/ue40-party-44-more-die-party-ab-mitte-30-mit-dj-oli-e-22-01-2027/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "e4aa8c7fb7144268",
       "date": "2027-01-22",
       "title": "Beats & Bühne",
@@ -970,6 +1080,17 @@
       "end": null
     },
     {
+      "id": "db9e6f05d2feae16",
+      "date": "2027-01-22",
+      "title": "Ü40 Party 44 & MORE – DIE Party ab Mitte 30 mit DJ OLI E. – 22.01.2027",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "20:00",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/ue40-party-44-more-die-party-ab-mitte-30-mit-dj-oli-e-22-01-2027/",
+      "details": "Freitag, 22.01.2027 20 Uhr DIE Party-Reihe im KREUZ Obermarchtal! Jede 5er-Frauengruppe erhält eine Flasche Sekt gratis! Jeden vierten Freitag im Monat ab 20 Uhr: 44 & MORE - DIE Party...",
+      "end": null
+    },
+    {
       "id": "50bb0924713340fb",
       "date": "2027-01-23",
       "title": "Monopop",
@@ -977,6 +1098,17 @@
       "genre": "Konzerte",
       "time": "",
       "url": "https://www.stellwerk-schelklingen.com/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f8e44f6d5c8bda51",
+      "date": "2027-01-23",
+      "title": "TANZEN BITTE! Schlager | Discofox",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/tanzen-bitte-schlager-discofox-23-01-2027-2/",
       "details": "",
       "end": null
     },
@@ -1000,6 +1132,17 @@
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/neujahrskonzert-2027",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "5ecef289dcc62e29",
+      "date": "2027-01-23",
+      "title": "TANZEN BITTE! Schlager | Discofox – 23.01.2027",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "19:00",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/tanzen-bitte-schlager-discofox-23-01-2027-2/",
+      "details": "​DIE Party-Reihe im KREUZ: Jeden zweiten Freitag und vierten Samstag im Monat",
       "end": null
     },
     {
@@ -1077,6 +1220,17 @@
       "time": "20:00",
       "url": "https://www.club-manufaktur.de/event/wolfgang-schorlau-liest-aus-das-kalte-werk/",
       "details": "Wolfgang Schorlaus neuer Roman handelt von der Frage, was für uns alle auf dem Spiel steht, von den Schatten der Vergangenheit und von den brutalen Arbeitsbedingungen der Zukunft – oder ist es längst die Gegenwart?",
+      "end": null
+    },
+    {
+      "id": "e9918af5d4adb3d1",
+      "date": "2027-01-29",
+      "title": "CannaLight Dinner – 4-Gänge-Hanf-Menü bei Kerzenschein",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/event/cannalight-dinner-4-gaenge-hanf-menue-bei-kerzenschein/",
+      "details": "",
       "end": null
     },
     {
@@ -1278,13 +1432,13 @@
       "end": null
     },
     {
-      "id": "fed27c6a6e9f5ba4",
+      "id": "ee83f45bf4efe873",
       "date": "2027-02-05",
-      "title": "geöffnet ab 17 Uhr • Konzertbeginn nicht vor 20.30 Uhr",
+      "title": "VERRAT & ÜBERFALL (Punk-Rock)",
       "place": "Hemperium Ulm",
       "genre": "Konzerte",
       "time": "",
-      "url": "https://www.hemperium.de/events/",
+      "url": "https://www.hemperium.de/event/verrat-ueberfall-punk-rock/",
       "details": "",
       "end": null
     },
@@ -1487,6 +1641,17 @@
       "end": null
     },
     {
+      "id": "be72a818a92144ef",
+      "date": "2027-02-12",
+      "title": "CannaLight Dinner – 4-Gänge-Hanf-Menü bei Kerzenschein",
+      "place": "Hemperium Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.hemperium.de/event/cannalight-dinner-4-gaenge-hanf-menue-bei-kerzenschein/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "137ded16d162966b",
       "date": "2027-02-12",
       "title": "Open Rehearsal mit Nina Plantefève-Castryck",
@@ -1531,6 +1696,17 @@
       "end": null
     },
     {
+      "id": "3b5f4d42e23663cd",
+      "date": "2027-02-13",
+      "title": "Hard Rock Disco | Greatest Ever Classics",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hard-rock-disco-greatest-ever-classics-13-02-2027/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "1a65fd8bac16ce37",
       "date": "2027-02-13",
       "title": "Hinter den Kulissen",
@@ -1561,6 +1737,17 @@
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/together-in-motion-tanz",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "077d409d991d4f41",
+      "date": "2027-02-13",
+      "title": "Hard Rock Disco | Greatest Ever Classics – 13.02.2027",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "20:00",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hard-rock-disco-greatest-ever-classics-13-02-2027/",
+      "details": "Hard Rock Disco mit DJ Andi P. Greatest Ever Classics 13. Februar 2027, 20 Uhr.",
       "end": null
     },
     {
@@ -1707,6 +1894,17 @@
       "end": null
     },
     {
+      "id": "9016c686192a30e3",
+      "date": "2027-02-20",
+      "title": "Hippie and the Boss",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hippie-and-the-boss-20-02-2027/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "93fb1c372355fd11",
       "date": "2027-02-20",
       "title": "Eugen Onegin",
@@ -1726,6 +1924,17 @@
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/die-ehebrecherinnen",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "f3f4431267260368",
+      "date": "2027-02-20",
+      "title": "Hippie and the Boss – 20.02.2027",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Konzerte",
+      "time": "20:00",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hippie-and-the-boss-20-02-2027/",
+      "details": "Hippie and the Boss - Evergreens unplugged",
       "end": null
     },
     {
@@ -1773,9 +1982,9 @@
       "end": null
     },
     {
-      "id": "071c9ebfd3506e18",
+      "id": "8b1fd6ecbd6437d2",
       "date": "2027-02-22",
-      "title": "DAS LUMPENPACK — wenige Tickets übrig! Bevor der Mut dich verlässt - Tour",
+      "title": "DAS LUMPENPACK — AUSVERKAUFT Bevor der Mut dich verlässt - Tour",
       "place": "ROXY Ulm",
       "genre": "Konzerte",
       "time": "20:00",
@@ -1791,6 +2000,17 @@
       "genre": "Bühne",
       "time": "19:00",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/soiree-jeeps",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "008fa37edde468ae",
+      "date": "2027-02-23",
+      "title": "2. Schorndorfer Kulturempfang",
+      "place": "Club Manufaktur",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.club-manufaktur.de/event/2-schorndorfer-kulturempfang/",
       "details": "",
       "end": null
     },
@@ -2136,6 +2356,17 @@
       "end": null
     },
     {
+      "id": "93cde5055e5a9d94",
+      "date": "2027-03-13",
+      "title": "Jeeps",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:30",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/jeeps",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "45c8b2e08e279464",
       "date": "2027-03-13",
       "title": "DE STAAT (NL)",
@@ -2345,17 +2576,6 @@
       "end": null
     },
     {
-      "id": "9d984d81daccb999",
-      "date": "2027-05-01",
-      "title": "Made in Iron – Support Edge of Blame",
-      "place": "Kreuz Obermarchtal",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://kreuz-obermarchtal.de/mehr-infos/made-in-iron-01-05-2027/",
-      "details": "",
-      "end": null
-    },
-    {
       "id": "6a7ed312b2dac527",
       "date": "2027-05-01",
       "title": "Okapi Bluesband",
@@ -2364,17 +2584,6 @@
       "time": "",
       "url": "https://www.stellwerk-schelklingen.com/",
       "details": "",
-      "end": null
-    },
-    {
-      "id": "9ec654c48af9ba52",
-      "date": "2027-05-01",
-      "title": "Made in Iron – Support Edge of Blame – 01.05.2027",
-      "place": "Kreuz Obermarchtal",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://kreuz-obermarchtal.de/mehr-infos/made-in-iron-01-05-2027/",
-      "details": "Made in Iron - The Tribute to The Beast. + Support Edge of Blame 01.05.2027 - 19 Uhr.",
       "end": null
     },
     {
@@ -2510,7 +2719,7 @@
       "name": "Club Manufaktur",
       "url": "https://www.club-manufaktur.de/kategorie/alle-events/",
       "state": "ok",
-      "count": 27,
+      "count": 28,
       "note": ""
     },
     {
@@ -2538,7 +2747,7 @@
       "name": "Pauluskirche",
       "url": "https://www.pauluskirche-ulm.de/kirchen-musik.html",
       "state": "ok",
-      "count": 4,
+      "count": 3,
       "note": ""
     },
     {
@@ -2650,7 +2859,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 16,
+      "count": 27,
       "note": ""
     },
     {
@@ -2664,7 +2873,7 @@
       "name": "Hemperium Ulm",
       "url": "https://www.hemperium.de/events/",
       "state": "ok",
-      "count": 10,
+      "count": 11,
       "note": ""
     },
     {
@@ -2692,7 +2901,7 @@
       "name": "Kreuz Obermarchtal",
       "url": "https://kreuz-obermarchtal.de/veranstaltungen/",
       "state": "ok",
-      "count": 17,
+      "count": 23,
       "note": ""
     },
     {
