@@ -1,28 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:25:29.861663+00:00",
+  "generatedAt": "2026-12-24T12:35:04.392146+00:00",
   "events": [
-    {
-      "id": "dca8e3425b56aa85",
-      "date": "2026-12-22",
-      "title": "MiU – Szene Beben Musikerinitiative Ulm",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5740",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "af5c213c8b494164",
-      "date": "2026-12-23",
-      "title": "Between the Bars x GOLD x-Mas",
-      "place": "GOLD",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://dasgold.org/konzert/between-the-bars-x-gold-x-mas/",
-      "details": "23.12.2026 | Bar",
-      "end": null
-    },
     {
       "id": "6a4b34a6149817ae",
       "date": "2026-12-23",
@@ -35,215 +13,6 @@
       "end": null
     },
     {
-      "id": "cb0d69da37da20fe",
-      "date": "2026-12-23",
-      "title": "Licht unter die Haut",
-      "place": "Villa Rot",
-      "genre": "Kunst",
-      "time": "",
-      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
-      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
-      "end": "2027-02-07"
-    },
-    {
-      "id": "ec99d35c90bc094b",
-      "date": "2026-12-23",
-      "title": "Ü40 Party 44 & MORE – DIE Party ab Mitte 30 mit DJ OLI E.",
-      "place": "Kreuz Obermarchtal",
-      "genre": "Club",
-      "time": "",
-      "url": "https://kreuz-obermarchtal.de/mehr-infos/44-more-die-party-ab-mitte-30-mit-dj-oli-e-23-12-2026-2/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "38bebde95800e141",
-      "date": "2026-12-23",
-      "title": "GRÜN kann ab und zu auch sehr skurril sein",
-      "place": "MSZU - Müller Schießzentrum Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "33899f111c224b15",
-      "date": "2026-12-23",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7eeffe579913e449",
-      "date": "2026-12-23",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "8ab8d0d9d97bed1f",
-      "date": "2026-12-23",
-      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "b533913d38d7c119",
-      "date": "2026-12-23",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c1f2b95539eb70a0",
-      "date": "2026-12-23",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "ef3277a96b496c16",
-      "date": "2026-12-23",
-      "title": "\"Wunschzettel 5.0\" XMAS-Show",
-      "place": "VW ART Gallery",
-      "genre": "Konzerte",
-      "time": "12:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "cec46f5318cf336a",
-      "date": "2026-12-23",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "9316383fb115b8aa",
-      "date": "2026-12-23",
-      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
-      "place": "Kunstverein Ulm",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "3bd407b6a589a086",
-      "date": "2026-12-23",
-      "title": "WIR MACHEN ULM",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "95ff3dde6a7c02fb",
-      "date": "2026-12-23",
-      "title": "ulm stories",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "b0a9851b93c167c5",
-      "date": "2026-12-23",
-      "title": "Der Weihnachtshase",
-      "place": "Lindenhalle Ehingen(Donau)",
-      "genre": "Konzerte",
-      "time": "15:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "17cc6136a8d79138",
-      "date": "2026-12-23",
-      "title": "Kalte Schulter, warme Tür — Dias und DJ",
-      "place": "Kunstverein Ulm",
-      "genre": "Club",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "cfaa8aa53b2895b6",
-      "date": "2026-12-23",
-      "title": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
-      "place": "Kath. Pfarrheim",
-      "genre": "Konzerte",
-      "time": "19:30",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "d5a6a3f83f8b95ca",
-      "date": "2026-12-23",
-      "title": "Christmas Night mit Joo Kraus & Freunden",
-      "place": "Pauluskirche Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "d8d1a79e01159a17",
-      "date": "2026-12-23",
-      "title": "Così fan tutte",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "46d7fdabbdfd175d",
-      "date": "2026-12-23",
-      "title": "Ü40 Party 44 & MORE – DIE Party ab Mitte 30 mit DJ OLI E. – 23.12.2026",
-      "place": "Kreuz Obermarchtal",
-      "genre": "Club",
-      "time": "20:00",
-      "url": "https://kreuz-obermarchtal.de/mehr-infos/44-more-die-party-ab-mitte-30-mit-dj-oli-e-23-12-2026-2/",
-      "details": "Mittwoch, 23.12.2026 20 Uhr DIE Party-Reihe im KREUZ Obermarchtal! Jede 5er-Frauengruppe erhält eine Flasche Sekt gratis! Jeden vierten Freitag im Monat ab 20 Uhr: 44 & MORE - DIE Party...",
-      "end": null
-    },
-    {
       "id": "bc5bc6806df1c610",
       "date": "2026-12-24",
       "title": "Heute geschlossen",
@@ -253,6 +22,17 @@
       "url": "https://www.hemperium.de/events/",
       "details": "",
       "end": null
+    },
+    {
+      "id": "952474815f5d91f2",
+      "date": "2026-12-24",
+      "title": "Licht unter die Haut",
+      "place": "Villa Rot",
+      "genre": "Kunst",
+      "time": "",
+      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
+      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
+      "end": "2027-02-07"
     },
     {
       "id": "2170c55bb2bf6f9f",
@@ -398,13 +178,112 @@
       "end": null
     },
     {
+      "id": "148ea236ccfe8a46",
+      "date": "2026-12-25",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "38bc731bdf4db27a",
+      "date": "2026-12-25",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "19bf6203ef6ec3c4",
+      "date": "2026-12-25",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "8339e737edba9edc",
+      "date": "2026-12-25",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ace78f98e589fd23",
+      "date": "2026-12-25",
+      "title": "KLÖTZE KLOTZEN 3.0",
+      "place": "Museum in der Klostermühle, Museum Söflingen",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3db05f25085ffdc6",
+      "date": "2026-12-25",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "6ef4cbec71110a9f",
+      "date": "2026-12-25",
+      "title": "ulm stories",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "87dc0e5aca4a2c38",
       "date": "2026-12-25",
       "title": "Kipppunkte",
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "19:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/kipppunkte",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "052166f62c92b53e",
+      "date": "2026-12-25",
+      "title": "PRIVACY",
+      "place": "Cocomo Club Ulm",
+      "genre": "Konzerte",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d673e6c4b2b6dfa7",
+      "date": "2026-12-25",
+      "title": "CHRISTMAS inna DANCEHALL MIT SOUND AMBASSADORS 6 MONTARO",
+      "place": "Hemperium",
+      "genre": "Club",
+      "time": "22:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -2411,6 +2290,17 @@
       "end": null
     },
     {
+      "id": "c4518a5765d740ee",
+      "date": "2027-03-14",
+      "title": "Così fan tutte",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "15:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/cosi-fan-tutte",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "04f93e8da531cea2",
       "date": "2027-03-19",
       "title": "BIRD CALLS (D/FR/NOR) – Matthias Müller – Laure Boer – Paal Nilssen-Love – Jazz",
@@ -2529,6 +2419,28 @@
       "time": "",
       "url": "https://www.stellwerk-schelklingen.com/",
       "details": "",
+      "end": null
+    },
+    {
+      "id": "a283d3bc742fa0fb",
+      "date": "2027-04-10",
+      "title": "Hard Rock Disco | Greatest Ever Classics",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hard-rock-disco-greatest-ever-classics-10-04-2027/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "fa626c6368482371",
+      "date": "2027-04-10",
+      "title": "Hard Rock Disco | Greatest Ever Classics – 10.04.2027",
+      "place": "Kreuz Obermarchtal",
+      "genre": "Club",
+      "time": "20:00",
+      "url": "https://kreuz-obermarchtal.de/mehr-infos/hard-rock-disco-greatest-ever-classics-10-04-2027/",
+      "details": "Hard Rock Disco mit DJ Andi P. Greatest Ever Classics 10. April 2027, 20 Uhr.",
       "end": null
     },
     {
@@ -2789,7 +2701,7 @@
       "name": "ROXY Ulm",
       "url": "https://www.roxy.ulm.de/programm/programm.php",
       "state": "ok",
-      "count": 40,
+      "count": 39,
       "note": ""
     },
     {
@@ -2852,7 +2764,7 @@
       "name": "GOLD",
       "url": "https://dasgold.org/programm/",
       "state": "ok",
-      "count": 7,
+      "count": 6,
       "note": ""
     },
     {
@@ -2936,7 +2848,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 28,
+      "count": 22,
       "note": ""
     },
     {
