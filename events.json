@@ -1,31 +1,9 @@
 {
-  "generatedAt": "2026-12-28T14:28:19.268064+00:00",
+  "generatedAt": "2026-12-29T13:38:44.688704+00:00",
   "events": [
     {
-      "id": "e51aa5fab31a4bf7",
-      "date": "2026-12-27",
-      "title": "Siyou Gospel-Project",
-      "place": "Pauluskirche",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.pauluskirche-ulm.de/termine/siyou-gospel-project-3.html",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "ca6b42bf13f9eab4",
-      "date": "2026-12-28",
-      "title": "Heute geschlossen",
-      "place": "Hemperium Ulm",
-      "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.hemperium.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "184cf7f78e1bb357",
-      "date": "2026-12-28",
+      "id": "aaf13a84089fd741",
+      "date": "2026-12-29",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -33,61 +11,6 @@
       "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
       "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
       "end": "2027-02-07"
-    },
-    {
-      "id": "51bb230cb714f149",
-      "date": "2026-12-28",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "47da06fb7768ed1e",
-      "date": "2026-12-28",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "65f9f830f889ded3",
-      "date": "2026-12-28",
-      "title": "BRAITINGER - Palastrock aus Ulm",
-      "place": "Altes Theater Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "f4d729e29843aa26",
-      "date": "2026-12-28",
-      "title": "Die Autos",
-      "place": "GOLD",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://dasgold.org/konzert/die-autos/",
-      "details": "28.12.2026 | 20h | Ulm",
-      "end": null
-    },
-    {
-      "id": "30e5c44cdb31e9c6",
-      "date": "2026-12-28",
-      "title": "FUCKIN' MONDAY: Getränkebörse!",
-      "place": "Hinteres Kreuz",
-      "genre": "Konzerte",
-      "time": "21:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
     },
     {
       "id": "7535de4384909315",
@@ -207,6 +130,160 @@
       "genre": "Konzerte",
       "time": "20:00",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5519",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d5fb10344e155848",
+      "date": "2026-12-30",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "a804bc4abd05edbd",
+      "date": "2026-12-30",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "b949da43167d95ec",
+      "date": "2026-12-30",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "91ee1dc3356926bf",
+      "date": "2026-12-30",
+      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "fbe80afef6e50e9b",
+      "date": "2026-12-30",
+      "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ec72cc0bd5cd9401",
+      "date": "2026-12-30",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "fc9898d5bad152ab",
+      "date": "2026-12-30",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7c2ef29c600cee55",
+      "date": "2026-12-30",
+      "title": "\"Wunschzettel 5.0\" XMAS-Show",
+      "place": "VW ART Gallery",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "dd4fe4ebd6fa99d6",
+      "date": "2026-12-30",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "8d22b25a77077d73",
+      "date": "2026-12-30",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "bc0c97171af450f5",
+      "date": "2026-12-30",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "3125a1c0a3d75ee4",
+      "date": "2026-12-30",
+      "title": "ulm stories",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d9d968367073b465",
+      "date": "2026-12-30",
+      "title": "Diven",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ccd6f7cdf337fc82",
+      "date": "2026-12-30",
+      "title": "Sänger:innen willkommen - Ulmer Konzertchor S/A/T/B/m/w/d/LGTBQ+",
+      "place": "Kath. Pfarrheim",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -361,7 +438,7 @@
       "genre": "Konzerte",
       "time": "19:00",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/night-of-the-kings-05-01-2027/",
-      "details": "Black & Damned | Then Comes The Night | Impuls MLBR",
+      "details": "Black & Damned | Then Comes The Night",
       "end": null
     },
     {
@@ -2625,9 +2702,9 @@
     {
       "name": "Pauluskirche",
       "url": "https://www.pauluskirche-ulm.de/kirchen-musik.html",
-      "state": "ok",
-      "count": 1,
-      "note": ""
+      "state": "needs_parser",
+      "count": 0,
+      "note": "Seite erreichbar, aber keine zuverlässig erkannten zukünftigen Termine"
     },
     {
       "name": "DONAU 3 FM",
@@ -2654,7 +2731,7 @@
       "name": "GOLD",
       "url": "https://dasgold.org/programm/",
       "state": "ok",
-      "count": 6,
+      "count": 5,
       "note": ""
     },
     {
@@ -2738,7 +2815,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 14,
+      "count": 24,
       "note": ""
     },
     {
@@ -2752,7 +2829,7 @@
       "name": "Hemperium Ulm",
       "url": "https://www.hemperium.de/events/",
       "state": "ok",
-      "count": 7,
+      "count": 6,
       "note": ""
     },
     {
