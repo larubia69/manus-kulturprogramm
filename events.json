@@ -1,127 +1,6 @@
 {
-  "generatedAt": "2026-12-29T13:38:44.688704+00:00",
+  "generatedAt": "2026-12-30T12:55:40.408645+00:00",
   "events": [
-    {
-      "id": "aaf13a84089fd741",
-      "date": "2026-12-29",
-      "title": "Licht unter die Haut",
-      "place": "Villa Rot",
-      "genre": "Kunst",
-      "time": "",
-      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
-      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
-      "end": "2027-02-07"
-    },
-    {
-      "id": "7535de4384909315",
-      "date": "2026-12-29",
-      "title": "GRÜN kann ab und zu auch sehr skurril sein",
-      "place": "MSZU - Müller Schießzentrum Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "841bb84aec47c450",
-      "date": "2026-12-29",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "bcbf677e819a4665",
-      "date": "2026-12-29",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "70eec6e4e8a99e73",
-      "date": "2026-12-29",
-      "title": "Ausstellung \"Hochschule für Gestaltung Ulm. Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "190d2a86a5a1112f",
-      "date": "2026-12-29",
-      "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "c27885e9c228c8ea",
-      "date": "2026-12-29",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a0446f038ea0f87e",
-      "date": "2026-12-29",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "565ab80c0a39fbb9",
-      "date": "2026-12-29",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "13:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "283b19bc0cb77735",
-      "date": "2026-12-29",
-      "title": "Hanuman Chalisa und Aarti",
-      "place": "Sri Neem Karoli Baba Mandir",
-      "genre": "Konzerte",
-      "time": "19:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "29baaba31e40affc",
-      "date": "2026-12-29",
-      "title": "VAN HOLZEN",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
     {
       "id": "70ad83a32929da6f",
       "date": "2026-12-29",
@@ -132,6 +11,17 @@
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5519",
       "details": "",
       "end": null
+    },
+    {
+      "id": "cd70d7a46403c922",
+      "date": "2026-12-30",
+      "title": "Licht unter die Haut",
+      "place": "Villa Rot",
+      "genre": "Kunst",
+      "time": "",
+      "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
+      "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
+      "end": "2027-02-07"
     },
     {
       "id": "d5fb10344e155848",
@@ -299,13 +189,112 @@
       "end": null
     },
     {
-      "id": "82b6f31538820868",
+      "id": "99389c074c7f6234",
       "date": "2026-12-31",
-      "title": "ROXY Silvester Show — Ausverkauft Zweite Show",
-      "place": "ROXY Ulm",
+      "title": "GRÜN kann ab und zu auch sehr skurril sein",
+      "place": "MSZU - Müller Schießzentrum Ulm",
       "genre": "Konzerte",
-      "time": "",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=12&j=2026&vid=5722",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "bdb09e86bfbd9358",
+      "date": "2026-12-31",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "6f362356863181ee",
+      "date": "2026-12-31",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f590b5f837d6c3ba",
+      "date": "2026-12-31",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "04f0f7071fc8e596",
+      "date": "2026-12-31",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "db6bc750719d867d",
+      "date": "2026-12-31",
+      "title": "\"Wunschzettel 5.0\" XMAS-Show",
+      "place": "VW ART Gallery",
+      "genre": "Konzerte",
+      "time": "12:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c7a8fc43d678d433",
+      "date": "2026-12-31",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "13:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "506b0dcd5c701e0b",
+      "date": "2026-12-31",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "be65c4ce31d04d3e",
+      "date": "2026-12-31",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "04c85d37ee75199c",
+      "date": "2026-12-31",
+      "title": "ulm stories",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -321,13 +310,68 @@
       "end": null
     },
     {
+      "id": "436ca21c56349505",
+      "date": "2026-12-31",
+      "title": "ROXY Silvester Show",
+      "place": "ROXY Ulm",
+      "genre": "Konzerte",
+      "time": "17:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d567e7548be52c22",
+      "date": "2026-12-31",
+      "title": "Diven",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "19:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "355cc3192c46babc",
       "date": "2026-12-31",
       "title": "Ball im Savoy",
       "place": "Theater Ulm",
       "genre": "Bühne",
       "time": "20:00",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/ball-im-savoy",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "7b5ade9c040b3d94",
+      "date": "2026-12-31",
+      "title": "Ein Tisch für Zwei",
+      "place": "Theaterei Herrlingen",
+      "genre": "Konzerte",
+      "time": "20:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "c42cb2090ae3bf93",
+      "date": "2026-12-31",
+      "title": "NEW YEARS EVE – Silvesterparty Cocomo Ulm",
+      "place": "Cocomo Club Ulm",
+      "genre": "Club",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "dcb30a3eda2ef11a",
+      "date": "2026-12-31",
+      "title": "STUDY FEVER: Spätvorlesung",
+      "place": "Hinteres Kreuz",
+      "genre": "Literatur",
+      "time": "21:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -1366,6 +1410,17 @@
       "end": null
     },
     {
+      "id": "a5374645caba703c",
+      "date": "2027-02-10",
+      "title": "ROXY Dance Semi-Pro Ballett mit Suni Park",
+      "place": "ROXY Ulm",
+      "genre": "Bühne",
+      "time": "",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5812",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "035710ff35688742",
       "date": "2027-02-10",
       "title": "Ringlstetter & Band — AUSVERKAUFT Bellavista Tour 2027",
@@ -1384,6 +1439,17 @@
       "genre": "Club",
       "time": "",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5771",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9d5aa1ba76435ea7",
+      "date": "2027-02-11",
+      "title": "ROXY Dance Semi-Pro Contemporary mit Nina Plantefève-Castryck",
+      "place": "ROXY Ulm",
+      "genre": "Club",
+      "time": "17:00",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5813",
       "details": "",
       "end": null
     },
@@ -1421,13 +1487,24 @@
       "end": null
     },
     {
-      "id": "137ded16d162966b",
+      "id": "def90ed776fa8e70",
       "date": "2027-02-12",
       "title": "Open Rehearsal mit Nina Plantefève-Castryck",
       "place": "ROXY Ulm",
       "genre": "Club",
-      "time": "18:00",
+      "time": "",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5772",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "cd9ffd14b309f58b",
+      "date": "2027-02-12",
+      "title": "ROXY Dance Semi-Pro Contemporary mit Gabriel Mathéo Bellucci",
+      "place": "ROXY Ulm",
+      "genre": "Club",
+      "time": "",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5814",
       "details": "",
       "end": null
     },
@@ -1476,6 +1553,28 @@
       "end": null
     },
     {
+      "id": "ba60c08bd85fbdd3",
+      "date": "2027-02-13",
+      "title": "ROXY Dance Semi-Pro Contemporary mit Gabriel Mathéo Bellucci",
+      "place": "ROXY Ulm",
+      "genre": "Club",
+      "time": "",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5815",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "d674f3ab102d9e66",
+      "date": "2027-02-13",
+      "title": "The Magic Mumble Jumble Come Together Tour 2027",
+      "place": "ROXY Ulm",
+      "genre": "Konzerte",
+      "time": "",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5557",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "1a65fd8bac16ce37",
       "date": "2027-02-13",
       "title": "Hinter den Kulissen",
@@ -1517,17 +1616,6 @@
       "time": "20:00",
       "url": "https://kreuz-obermarchtal.de/mehr-infos/hard-rock-disco-greatest-ever-classics-13-02-2027/",
       "details": "Hard Rock Disco mit DJ Andi P. Greatest Ever Classics 13. Februar 2027, 20 Uhr.",
-      "end": null
-    },
-    {
-      "id": "670524030dd4e84e",
-      "date": "2027-02-13",
-      "title": "The Magic Mumble Jumble Come Together Tour 2027",
-      "place": "ROXY Ulm",
-      "genre": "Konzerte",
-      "time": "20:00",
-      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5557",
-      "details": "",
       "end": null
     },
     {
@@ -1648,6 +1736,17 @@
       "genre": "Bühne",
       "time": "20:00",
       "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5584",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "79070611fc1e45a6",
+      "date": "2027-02-19",
+      "title": "Showbuddies Improtheater: Showbuddies vs. Gäste",
+      "place": "ROXY Ulm",
+      "genre": "Bühne",
+      "time": "20:00",
+      "url": "https://www.roxy.ulm.de/programm/programm.php?m=2&j=2027&vid=5811",
       "details": "",
       "end": null
     },
@@ -2668,7 +2767,7 @@
       "name": "ROXY Ulm",
       "url": "https://www.roxy.ulm.de/programm/programm.php",
       "state": "ok",
-      "count": 39,
+      "count": 44,
       "note": ""
     },
     {
@@ -2723,9 +2822,9 @@
     {
       "name": "Was geht?",
       "url": "https://www.wasgehtapp.de/index.php?radius=20&select_ort=1&ort=Ulm&x=9.98489&y=48.3917&region=01",
-      "state": "needs_parser",
+      "state": "error",
       "count": 0,
-      "note": "Seite erreichbar, aber keine zuverlässig erkannten zukünftigen Termine"
+      "note": "403 Client Error: Forbidden for url: https://www.wasgehtapp.de/index.php?radius=20&select_ort=1&ort=Ulm&x=9.98489&y=48.3917&region=01"
     },
     {
       "name": "GOLD",
@@ -2802,20 +2901,20 @@
       "url": "https://www.eventim.de/cityd/neu-ulm-175/",
       "state": "error",
       "count": 0,
-      "note": "HTTPSConnectionPool(host='www.eventim.de', port=443): Read timed out. (read timeout=9)"
+      "note": "403 Client Error: Forbidden for url: https://www.eventim.de/cityd/neu-ulm-175/"
     },
     {
       "name": "Eventim Ulm",
       "url": "https://www.eventim.de/city/ulm-87/",
       "state": "error",
       "count": 0,
-      "note": "HTTPSConnectionPool(host='www.eventim.de', port=443): Read timed out. (read timeout=9)"
+      "note": "403 Client Error: Forbidden for url: https://www.eventim.de/city/ulm-87/"
     },
     {
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 24,
+      "count": 32,
       "note": ""
     },
     {
