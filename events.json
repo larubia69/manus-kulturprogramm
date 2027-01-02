@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T13:45:34.544913+00:00",
+  "generatedAt": "2027-01-02T12:21:21.675744+00:00",
   "events": [
     {
-      "id": "13a9a8654d0efd51",
-      "date": "2027-01-01",
+      "id": "9d159b8ab9b0ff98",
+      "date": "2027-01-02",
       "title": "Licht unter die Haut",
       "place": "Villa Rot",
       "genre": "Kunst",
@@ -11,149 +11,6 @@
       "url": "https://villa-rot.de/programm/ausstellungen/licht-unter-die-haut/",
       "details": "Ausstellung vom 25.10.2026 bis 07.02.2027; Öffnungszeiten auf der Originalseite.",
       "end": "2027-02-07"
-    },
-    {
-      "id": "1127915db35cb044",
-      "date": "2027-01-01",
-      "title": "GRÜN kann ab und zu auch sehr skurril sein",
-      "place": "MSZU - Müller Schießzentrum Ulm",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "d110d883e26595b6",
-      "date": "2027-01-01",
-      "title": "Louise Stomps. Konturen des Inneren",
-      "place": "Edwin Scharff Museum",
-      "genre": "Konzerte",
-      "time": "10:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "0d6532ab1ac3f220",
-      "date": "2027-01-01",
-      "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "5cc62f0addf3d61e",
-      "date": "2027-01-01",
-      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
-      "place": "HfG-Archiv Ulm",
-      "genre": "Kunst",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "d0252851e2a1da99",
-      "date": "2027-01-01",
-      "title": "Santa Claus is taking a nap",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "93a71a730220c6c3",
-      "date": "2027-01-01",
-      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
-      "place": "Stadthaus Ulm",
-      "genre": "Konzerte",
-      "time": "11:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "1f29301364059b14",
-      "date": "2027-01-01",
-      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
-      "place": "Kunstverein Ulm",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "35ddc683406877c8",
-      "date": "2027-01-01",
-      "title": "Die Einsteins - Museum einer Ulmer Familie",
-      "place": "Museum „Die Einsteins“",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "a7ed594b52f66311",
-      "date": "2027-01-01",
-      "title": "KLÖTZE KLOTZEN 3.0",
-      "place": "Museum in der Klostermühle, Museum Söflingen",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7c01e633a030d8a1",
-      "date": "2027-01-01",
-      "title": "WIR MACHEN ULM",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "7b4d45e643d1bd4c",
-      "date": "2027-01-01",
-      "title": "ulm stories",
-      "place": "m25",
-      "genre": "Konzerte",
-      "time": "14:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "665c9b2347264815",
-      "date": "2027-01-01",
-      "title": "Neujahrskonzert 2027",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "18:00",
-      "url": "https://www.kultur-in-ulm.de/events/",
-      "details": "",
-      "end": null
-    },
-    {
-      "id": "cad6bbd0228570e5",
-      "date": "2027-01-02",
-      "title": "Öffentliche Bühnenprobe: Magic – die (fast) fantastischen Fünf",
-      "place": "Theater Ulm",
-      "genre": "Bühne",
-      "time": "09:45",
-      "url": "https://www.theater-ulm.de/spielplan/stuecke/oeffentliche-buehnenprobe-magic-die-fast-fantastischen-fuenf",
-      "details": "",
-      "end": null
     },
     {
       "id": "8aac3a7f5bb4c3b1",
@@ -321,6 +178,127 @@
       "end": null
     },
     {
+      "id": "26162435ceffe983",
+      "date": "2027-01-03",
+      "title": "Louise Stomps. Konturen des Inneren",
+      "place": "Edwin Scharff Museum",
+      "genre": "Konzerte",
+      "time": "10:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "693fdd557abe2d4f",
+      "date": "2027-01-03",
+      "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
+      "place": "Kunstverein Ulm",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "abfdd900c36c4adc",
+      "date": "2027-01-03",
+      "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "ebe64b5912c07425",
+      "date": "2027-01-03",
+      "title": "Die Einsteins - Museum einer Ulmer Familie",
+      "place": "Museum „Die Einsteins“",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "9b34fd58ee709b79",
+      "date": "2027-01-03",
+      "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
+      "place": "HfG-Archiv Ulm",
+      "genre": "Kunst",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "30e590d0a0adeb2b",
+      "date": "2027-01-03",
+      "title": "Santa Claus is taking a nap",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f11fbd1c554baec2",
+      "date": "2027-01-03",
+      "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "11:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2bbd676d8f5ec882",
+      "date": "2027-01-03",
+      "title": "KLÖTZE KLOTZEN 3.0",
+      "place": "Museum in der Klostermühle, Museum Söflingen",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "2a70437d213162fb",
+      "date": "2027-01-03",
+      "title": "WIR MACHEN ULM",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "f17b8cd5a38c59af",
+      "date": "2027-01-03",
+      "title": "ulm stories",
+      "place": "m25",
+      "genre": "Konzerte",
+      "time": "14:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "0a61dbee138c9015",
+      "date": "2027-01-03",
+      "title": "Führung durch die ständige Ausstellung im HfG-Archiv",
+      "place": "Museum Ulm",
+      "genre": "Kunst",
+      "time": "15:00",
+      "url": "https://www.kultur-in-ulm.de/events/",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "e4aa41de16db249d",
       "date": "2027-01-03",
       "title": "Neujahrskonzert 2027",
@@ -339,6 +317,17 @@
       "genre": "Bühne",
       "time": "19:30",
       "url": "https://www.theater-ulm.de/spielplan/stuecke/die-schoenste-version",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "e87329e7aa0c4227",
+      "date": "2027-01-03",
+      "title": "Diven",
+      "place": "Stadthaus Ulm",
+      "genre": "Konzerte",
+      "time": "19:30",
+      "url": "https://www.kultur-in-ulm.de/events/",
       "details": "",
       "end": null
     },
@@ -2433,6 +2422,28 @@
       "end": null
     },
     {
+      "id": "b45eee78091ec70c",
+      "date": "2027-03-21",
+      "title": "Matinée: A Streetcar Named Desire (Endstation Sehnsucht)",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "11:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/matinee-a-streetcar-named-desire",
+      "details": "",
+      "end": null
+    },
+    {
+      "id": "18089a29cd06f5da",
+      "date": "2027-03-21",
+      "title": "Così fan tutte",
+      "place": "Theater Ulm",
+      "genre": "Bühne",
+      "time": "19:00",
+      "url": "https://www.theater-ulm.de/spielplan/stuecke/cosi-fan-tutte",
+      "details": "",
+      "end": null
+    },
+    {
       "id": "9aba46781dc5752e",
       "date": "2027-03-22",
       "title": "Open Stage — Moderation: Kathi Wolf Die Überraschungsshow",
@@ -3101,7 +3112,7 @@
       "name": "Kultur in Ulm",
       "url": "https://www.kultur-in-ulm.de/",
       "state": "ok",
-      "count": 28,
+      "count": 27,
       "note": ""
     },
     {
